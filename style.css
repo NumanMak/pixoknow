@@ -93,6 +93,7 @@ summary{cursor:pointer;color:var(--mute);font-size:19px;padding:10px 0}
 .all span{border:1px solid var(--line);padding:2px 8px;font:500 13px/1.5 var(--m)}
 .all .me{border-color:var(--acc);color:var(--acc)}
 
+@media(min-width:521px){.topics button:first-child{grid-column:1/-1;min-height:44px}}
 @media(max-width:820px){.wrap{margin:auto;padding-top:24px}header{padding-bottom:calc(min(100vw,390px)*.53)}.go{position:sticky;bottom:8px;z-index:2}}
 @media(max-width:520px){body{font-size:20px}.panel{padding:12px}.topics{grid-template-columns:1fr 1fr}.spots{gap:2px}.spots i{font-size:10px}#ask h2{font-size:28px}#ans{font-size:24px}.top .logo{font-size:32px}.top .btn{font-size:18px}.hud b{font-size:32px}.clock b{font-size:40px}#res{padding-top:172px}.big #total{font-size:112px}}
 @media(max-height:640px){#res{padding-top:128px}#rt{font-size:44px}#rp{font-size:36px}.low{padding:8px;gap:4px}#ra{font-size:30px}}

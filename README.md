@@ -2,7 +2,7 @@
 
 Pixel genel kültür oyunu. Her cevap bir ülke; dart dünya haritasında o ülkeye saplanır. Oynamak için `index.html` dosyasını aç, kurulum yok.
 
-- 606 soru, 197 ülke, 8 konu. Turda 7 atış, soru başına 24 saniye.
+- 903 soru, 197 ülke, 9 konu. Turda 7 atış, soru başına 24 saniye.
 - Cevap ne kadar zorsa atış o kadar uzaktan: bar, çatı, balon, uçak, stratosfer, uzay, Ay. Puan x1'den x3'e kadar katlanır.
 - Listede olmayan ülke 3 saniye götürür. Vurulan ülkeler haritada turuncu kalır. Bilinmeyen soruda dart doğru ülkeyi gösterir, puan gelmez.
 

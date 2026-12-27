@@ -43,9 +43,9 @@ kultur|22|IKEA hangi ülkede kuruldu?|SWE
 kultur|36|Nokia hangi ülkenin şirketi?|FIN
 kultur|26|Samsung hangi ülkenin şirketi?|KOR
 kultur|60|Skype'ın yazılımı hangi Baltık ülkesinde geliştirildi?|EST
-kultur|30|Yüzüklerin Efendisi filmleri hangi ülkede çekildi?|NZL
-kultur|32|Parazit filminin yönetmeni Bong Joon-ho hangi ülkeden?|KOR
-kultur|70|Yönetmen Abbas Kiyarüstemi hangi ülkeden?|IRN
+sinema|30|Yüzüklerin Efendisi filmleri hangi ülkede çekildi?|NZL
+sinema|32|Parazit filminin yönetmeni Bong Joon-ho hangi ülkeden?|KOR
+sinema|70|Yönetmen Abbas Kiyarüstemi hangi ülkeden?|IRN
 kultur|50|Red Bull'un merkezi hangi ülkede?|AUT
 kultur|40|Atomium anıtı hangi ülkede?|BEL
 kultur|46|Petronas Kuleleri hangi ülkede?|MYS
@@ -202,3 +202,300 @@ cografya|87|Eski adı Dahomey olan ülke hangisi?|BEN
 cografya|75|Eski adı Rodezya olan ülke hangisi?|ZWE
 cografya|96|Eski adı Ellice Adaları olan ülke hangisi?|TUV
 cografya|94|Eski adı Yeni Hebridler olan ülke hangisi?|VUT
+sinema|14|La Casa de Papel dizisi hangi ülkenin yapımı?|ESP
+sinema|10|Squid Game dizisi hangi ülkenin yapımı?|KOR
+sinema|26|Dark dizisi hangi ülkenin yapımı?|DEU
+sinema|50|Fauda dizisi hangi ülkenin yapımı?|ISR
+sinema|18|Maşa ile Koca Ayı çizgi dizisi hangi ülkenin yapımı?|RUS
+sinema|44|Bluey çizgi dizisi hangi ülkenin yapımı?|AUS
+sinema|62|Pingu çizgi dizisi hangi ülkenin yapımı?|CHE
+sinema|16|Amélie filmi hangi ülkenin yapımı?|FRA
+sinema|24|Hayat Güzeldir filmi hangi ülkenin yapımı?|ITA
+sinema|36|Cennet Sineması (Cinema Paradiso) filmi hangi ülkenin yapımı?|ITA
+sinema|34|Bisiklet Hırsızları filmi hangi ülkenin yapımı?|ITA
+sinema|16|Ruhların Kaçışı filmi hangi ülkenin yapımı?|JPN
+sinema|34|İhtiyar Delikanlı (Oldboy, 2003) filmi hangi ülkenin yapımı?|KOR
+sinema|24|Zombi Ekspresi (Train to Busan) filmi hangi ülkenin yapımı?|KOR
+sinema|16|3 Aptal (3 Idiots) filmi hangi ülkenin yapımı?|IND
+sinema|38|RRR filmi hangi ülkenin yapımı?|IND
+sinema|34|Bir Ayrılık filmi hangi ülkenin yapımı?|IRN
+sinema|44|Cennetin Çocukları filmi hangi ülkenin yapımı?|IRN
+sinema|36|Tanrı Kent filmi hangi ülkenin yapımı?|BRA
+sinema|54|Hâlâ Buradayım (2024, Walter Salles) filmi hangi ülkenin yapımı?|BRA
+sinema|52|Asabiyim Ben filmi hangi ülkenin yapımı?|ARG
+sinema|56|Gözlerindeki Sır (2009) filmi hangi ülkenin yapımı?|ARG
+sinema|48|Bir Tur Daha (Druk) filmi hangi ülkenin yapımı?|DNK
+sinema|62|Trol Avcısı filmi hangi ülkenin yapımı?|NOR
+sinema|60|Dünyanın En Kötü İnsanı filmi hangi ülkenin yapımı?|NOR
+sinema|58|Kefernahum filmi hangi ülkenin yapımı?|LBN
+sinema|80|Theeb filmi hangi ülkenin yapımı?|JOR
+sinema|48|Ong Bak filmi hangi ülkenin yapımı?|THA
+sinema|62|Tarafsız Bölge (2001, Danis Tanović) filmi hangi ülkenin yapımı?|BIH
+sinema|76|Bal Ülkesi (Honeyland) filmi hangi ülkenin yapımı?|MKD
+sinema|64|4 Ay, 3 Hafta, 2 Gün filmi hangi ülkenin yapımı?|ROU
+sinema|58|Ida (2013) filmi hangi ülkenin yapımı?|POL
+sinema|62|Saul'un Oğlu filmi hangi ülkenin yapımı?|HUN
+sinema|66|Oscar ödüllü kedi animasyonu Flow filmi hangi ülkenin yapımı?|LVA
+sinema|70|Muhteşem Kadın (2017, Sebastián Lelio) filmi hangi ülkenin yapımı?|CHL
+sinema|58|Vecide (Wadjda) filmi hangi ülkenin yapımı?|SAU
+sinema|22|Yönetmen Akira Kurosawa hangi ülkeden?|JPN
+sinema|18|Yönetmen Hayao Miyazaki hangi ülkeden?|JPN
+sinema|34|Yönetmen Guillermo del Toro hangi ülkeden?|MEX
+sinema|40|Yönetmen Alfonso Cuarón hangi ülkeden?|MEX
+sinema|34|Yönetmen Pedro Almodóvar hangi ülkeden?|ESP
+sinema|40|Yönetmen Ingmar Bergman hangi ülkeden?|SWE
+sinema|46|Yönetmen Lars von Trier hangi ülkeden?|DNK
+sinema|66|Yönetmen Aki Kaurismäki hangi ülkeden?|FIN
+sinema|28|Yönetmen Christopher Nolan hangi ülkeden?|GBR
+sinema|36|Yönetmen Alfred Hitchcock hangi ülkeden?|GBR
+sinema|30|Yönetmen Peter Jackson hangi ülkeden?|NZL
+sinema|44|Yönetmen Taika Waititi hangi ülkeden?|NZL
+sinema|42|Yönetmen Denis Villeneuve hangi ülkeden?|CAN
+sinema|30|Yönetmen Sergio Leone hangi ülkeden?|ITA
+sinema|28|Yönetmen Federico Fellini hangi ülkeden?|ITA
+sinema|36|Yönetmen Luc Besson hangi ülkeden?|FRA
+sinema|50|Yönetmen Yorgos Lanthimos hangi ülkeden?|GRC
+sinema|56|Yönetmen Theo Angelopoulos hangi ülkeden?|GRC
+sinema|56|Yönetmen Krzysztof Kieślowski hangi ülkeden?|POL
+sinema|66|Yönetmen Béla Tarr hangi ülkeden?|HUN
+sinema|56|Yönetmen Andrey Zvyagintsev hangi ülkeden?|RUS
+sinema|8|Yönetmen Nuri Bilge Ceylan hangi ülkeden?|TUR
+sinema|84|Yönetmen Ousmane Sembène hangi ülkeden?|SEN
+sinema|84|Yönetmen Apichatpong Weerasethakul hangi ülkeden?|THA
+sinema|88|Yönetmen Lav Diaz hangi ülkeden?|PHL
+sinema|18|Oyuncu Arnold Schwarzenegger hangi ülkede doğdu?|AUT
+sinema|44|Oyuncu Christoph Waltz hangi ülkede doğdu?|AUT
+sinema|36|Oyuncu Jean-Claude Van Damme hangi ülkede doğdu?|BEL
+sinema|62|Oyuncu Audrey Hepburn hangi ülkede doğdu?|BEL
+sinema|34|Oyuncu Charlie Chaplin hangi ülkede doğdu?|GBR
+sinema|22|Oyuncu Hugh Jackman hangi ülkede doğdu?|AUS
+sinema|24|Oyuncu Margot Robbie hangi ülkede doğdu?|AUS
+sinema|30|Oyuncu Heath Ledger hangi ülkede doğdu?|AUS
+sinema|52|Oyuncu Russell Crowe hangi ülkede doğdu?|NZL
+sinema|26|Oyuncu Jim Carrey hangi ülkede doğdu?|CAN
+sinema|28|Oyuncu Ryan Reynolds hangi ülkede doğdu?|CAN
+sinema|64|Oyuncu Keanu Reeves hangi ülkede doğdu?|LBN
+sinema|36|Oyuncu Charlize Theron hangi ülkede doğdu?|ZAF
+sinema|56|Oyuncu Bruce Lee hangi ülkede doğdu?|USA
+sinema|20|Oyuncu Antonio Banderas hangi ülkede doğdu?|ESP
+sinema|18|Oyuncu Penélope Cruz hangi ülkede doğdu?|ESP
+sinema|34|Oyuncu Mads Mikkelsen hangi ülkede doğdu?|DNK
+sinema|44|Oyuncu Ingrid Bergman hangi ülkede doğdu?|SWE
+sinema|62|Oyuncu Michelle Yeoh hangi ülkede doğdu?|MYS
+sinema|56|Oyuncu Nina Dobrev hangi ülkede doğdu?|BGR
+sinema|50|Oyuncu Milla Jovovich'in doğduğu Kiev bugün hangi ülkede?|UKR
+sinema|54|Oyuncu Mila Kunis hangi ülkede doğdu?|UKR
+sinema|20|Oyuncu Monica Bellucci hangi ülkede doğdu?|ITA
+sinema|24|Oyuncu Sophia Loren hangi ülkede doğdu?|ITA
+sinema|70|Oyuncu Jean Reno hangi ülkede doğdu?|MAR
+sinema|28|Oyuncu Cillian Murphy hangi ülkede doğdu?|IRL
+sinema|40|Oyuncu Pierce Brosnan hangi ülkede doğdu?|IRL
+sinema|44|Oyuncu Pedro Pascal hangi ülkede doğdu?|CHL
+sinema|78|Oyuncu Oscar Isaac hangi ülkede doğdu?|GTM
+sinema|40|Oyuncu Ana de Armas hangi ülkede doğdu?|CUB
+sinema|20|Oyuncu Salma Hayek hangi ülkede doğdu?|MEX
+sinema|36|Oyuncu Sofía Vergara hangi ülkede doğdu?|COL
+sinema|38|Oyuncu Gal Gadot hangi ülkede doğdu?|ISR
+sinema|42|Oyuncu Ömer Şerif hangi ülkede doğdu?|EGY
+sinema|82|Oyuncu Djimon Hounsou hangi ülkede doğdu?|BEN
+sinema|20|Oyuncu Aamir Khan hangi ülkede doğdu?|IND
+sinema|16|Peaky Blinders dizisi hangi ülkede geçer?|GBR
+sinema|16|Narcos dizisinde anlatılan Pablo Escobar hangi ülkedendi?|COL
+sinema|34|Game of Thrones'ta Kral Şehri sahnelerinin çoğunun çekildiği Dubrovnik hangi ülkede?|HRV
+sinema|52|Star Wars'taki Tatooine çöl sahneleri ilk filmde hangi ülkede çekildi?|TUN
+sinema|52|Marslı ve Dune filmlerinin çekildiği Vadi Rum çölü hangi ülkede?|JOR
+sinema|26|Humphrey Bogart'ın oynadığı Casablanca filmi hangi ülkede geçer?|MAR
+sinema|14|Godzilla ilk kez hangi ülkenin sinemasında ortaya çıktı?|JPN
+sinema|46|Yasak Bölge 9 filmi hangi ülkede geçer?|ZAF
+sinema|60|İskoçya'nın Son Kralı filmindeki İdi Amin hangi ülkenin lideriydi?|UGA
+sinema|72|Kanlı Elmas filmi hangi ülkedeki iç savaşta geçer?|SLE
+sinema|46|Kara Şahin Düştü filmi hangi ülkede geçer?|SOM
+sinema|48|"Nollywood" hangi ülkenin film sektörüne denir?|NGA
+sinema|58|Ölüm Tarlaları (1984) filmi hangi ülkede geçer?|KHM
+sinema|28|Kıyamet (Apocalypse Now) filmi hangi ülkedeki savaşı anlatır?|VNM
+sinema|32|Roman Polanski'nin Piyanist filmi hangi ülkede geçer?|POL
+sinema|28|Mamma Mia! filmi hangi ülkedeki bir adada geçer?|GRC
+sinema|38|Encanto animasyonu hangi ülkede geçer?|COL
+sinema|18|Coco animasyonu hangi ülkenin Ölüler Günü geleneğini anlatır?|MEX
+sinema|24|Borat hangi ülkeden geldiğini söyler?|KAZ
+sinema|22|Sinemanın öncüsü Lumière kardeşler hangi ülkedendi?|FRA
+sinema|46|Neşeli Günler (The Sound of Music) filmi hangi ülkede geçer?|AUT
+sinema|82|Potemkin Zırhlısı'nın yönetmeni Eisenstein'ın doğduğu Riga bugün hangi ülkede?|LVA
+sinema|40|Tenten'in çizeri Hergé hangi ülkeden?|BEL
+sinema|48|Şirinler'in yaratıcısı Peyo hangi ülkeden?|BEL
+sinema|52|Mumin çizgi karakterleri hangi ülkede doğdu?|FIN
+sinema|20|Heidi'nin hikâyesi hangi ülkenin dağlarında geçer?|CHE
+sinema|30|Pippi Uzunçorap hangi ülkenin yazarının eseri?|SWE
+spor|8|Diego Maradona hangi ülkenin millî takımında oynadı?|ARG
+spor|7|Pelé hangi ülkenin millî takımında oynadı?|BRA
+spor|12|Zinedine Zidane hangi ülkenin millî takımında oynadı?|FRA
+spor|18|Johan Cruyff hangi ülkenin millî takımında oynadı?|NLD
+spor|24|Franz Beckenbauer hangi ülkenin millî takımında oynadı?|DEU
+spor|38|Eusébio hangi ülkenin millî takımında oynadı?|PRT
+spor|40|Ferenc Puskás hangi ülkenin millî takımında oynadı?|HUN
+spor|12|Zlatan Ibrahimović hangi ülkenin millî takımında oynadı?|SWE
+spor|14|Robert Lewandowski hangi ülkenin millî takımında oynadı?|POL
+spor|12|Erling Haaland hangi ülkenin millî takımında oynadı?|NOR
+spor|18|Kevin De Bruyne hangi ülkenin millî takımında oynadı?|BEL
+spor|22|Samuel Eto'o hangi ülkenin millî takımında oynadı?|CMR
+spor|24|Sadio Mané hangi ülkenin millî takımında oynadı?|SEN
+spor|14|Victor Osimhen hangi ülkenin millî takımında oynadı?|NGA
+spor|26|Achraf Hakimi hangi ülkenin millî takımında oynadı?|MAR
+spor|28|Riyad Mahrez hangi ülkenin millî takımında oynadı?|DZA
+spor|44|Keylor Navas hangi ülkenin millî takımında oynadı?|CRI
+spor|28|Alexis Sánchez hangi ülkenin millî takımında oynadı?|CHL
+spor|26|James Rodríguez hangi ülkenin millî takımında oynadı?|COL
+spor|22|Luis Suárez (Barcelona ve Liverpool'un golcüsü) hangi ülkenin millî takımında oynadı?|URY
+spor|38|Enner Valencia hangi ülkenin millî takımında oynadı?|ECU
+spor|60|Salomón Rondón hangi ülkenin millî takımında oynadı?|VEN
+spor|52|Paolo Guerrero hangi ülkenin millî takımında oynadı?|PER
+spor|58|Roque Santa Cruz hangi ülkenin millî takımında oynadı?|PRY
+spor|80|Dwight Yorke hangi ülkenin millî takımında oynadı?|TTO
+spor|22|Edin Džeko hangi ülkenin millî takımında oynadı?|BIH
+spor|20|Dušan Tadić hangi ülkenin millî takımında oynadı?|SRB
+spor|40|Marek Hamšík hangi ülkenin millî takımında oynadı?|SVK
+spor|42|Jan Oblak hangi ülkenin millî takımında oynadı?|SVN
+spor|30|Khvicha Kvaratskhelia hangi ülkenin millî takımında oynadı?|GEO
+spor|38|Henrikh Mkhitaryan hangi ülkenin millî takımında oynadı?|ARM
+spor|56|Goran Pandev hangi ülkenin millî takımında oynadı?|MKD
+spor|62|Stevan Jovetić hangi ülkenin millî takımında oynadı?|MNE
+spor|44|Vedat Muriqi hangi ülkenin millî takımında oynadı?|UNK
+spor|26|Andriy Şevçenko hangi ülkenin millî takımında oynadı?|UKR
+spor|66|Aliaksandr Hleb hangi ülkenin millî takımında oynadı?|BLR
+spor|30|David Alaba hangi ülkenin millî takımında oynadı?|AUT
+spor|32|Petr Čech hangi ülkenin millî takımında oynadı?|CZE
+spor|36|Hristo Stoichkov hangi ülkenin millî takımında oynadı?|BGR
+spor|36|Peter Schmeichel hangi ülkenin millî takımında oynadı?|DNK
+spor|50|Eiður Guðjohnsen hangi ülkenin millî takımında oynadı?|ISL
+spor|58|Jari Litmanen hangi ülkenin millî takımında oynadı?|FIN
+spor|42|Roy Keane hangi ülkenin millî takımında oynadı?|IRL
+spor|56|Tim Cahill hangi ülkenin millî takımında oynadı?|AUS
+spor|44|Park Ji-sung hangi ülkenin millî takımında oynadı?|KOR
+spor|44|Ali Daei hangi ülkenin millî takımında oynadı?|IRN
+spor|42|Asamoah Gyan hangi ülkenin millî takımında oynadı?|GHA
+spor|60|Emmanuel Adebayor hangi ülkenin millî takımında oynadı?|TGO
+spor|46|Pierre-Emerick Aubameyang hangi ülkenin millî takımında oynadı?|GAB
+spor|66|Frédéric Kanouté hangi ülkenin millî takımında oynadı?|MLI
+spor|72|Mbwana Samatta hangi ülkenin millî takımında oynadı?|TZA
+spor|50|Serhou Guirassy hangi ülkenin millî takımında oynadı?|GIN
+spor|40|Alphonso Davies hangi ülkenin millî takımında oynadı?|CAN
+spor|62|Leon Bailey hangi ülkenin millî takımında oynadı?|JAM
+spor|84|Patson Daka hangi ülkenin millî takımında oynadı?|ZMB
+spor|10|Tenisçi Rafael Nadal hangi ülkeden?|ESP
+spor|22|Tenisçi Jannik Sinner hangi ülkeden?|ITA
+spor|32|Tenisçi Iga Świątek hangi ülkeden?|POL
+spor|40|Tenisçi Simona Halep hangi ülkeden?|ROU
+spor|44|Tenisçi Ons Jabeur hangi ülkeden?|TUN
+spor|48|Tenisçi Grigor Dimitrov hangi ülkeden?|BGR
+spor|62|Tenisçi Jeļena Ostapenko hangi ülkeden?|LVA
+spor|20|Basketbolcu Dirk Nowitzki hangi ülkeden?|DEU
+spor|18|Basketbolcu Yao Ming hangi ülkeden?|CHN
+spor|18|Basketbolcu Victor Wembanyama hangi ülkeden?|FRA
+spor|30|Basketbolcu Manu Ginóbili hangi ülkeden?|ARG
+spor|38|Basketbolcu Arvydas Sabonis hangi ülkeden?|LTU
+spor|44|Basketbolcu Kristaps Porziņģis hangi ülkeden?|LVA
+spor|42|Basketbolcu Dražen Petrović hangi ülkeden?|HRV
+spor|44|Basketbolcu Joel Embiid hangi ülkede doğdu?|CMR
+spor|50|Basketbolcu Lauri Markkanen hangi ülkeden?|FIN
+spor|60|Basketbolcu Steven Adams hangi ülkeden?|NZL
+spor|66|Basketbolcu Nikola Vučević hangi ülkeden?|MNE
+spor|70|Basketbolcu Buddy Hield hangi ülkeden?|BHS
+spor|78|Basketbolcu Luol Deng'in doğduğu Vau (Wau) bugün hangi ülkede?|SSD
+spor|46|Atlet Armand Duplantis hangi ülke adına yarıştı?|SWE
+spor|52|Atlet Karsten Warholm hangi ülke adına yarıştı?|NOR
+spor|48|Atlet Sergey Bubka (1992'den sonra) hangi ülke adına yarıştı?|UKR
+spor|58|Atlet David Rudisha hangi ülke adına yarıştı?|KEN
+spor|62|Atlet Hicham El Guerrouj hangi ülke adına yarıştı?|MAR
+spor|64|Atlet Mutaz Essa Barshim hangi ülke adına yarıştı?|QAT
+spor|72|Atlet Arshad Nadeem hangi ülke adına yarıştı?|PAK
+spor|74|Atlet Joshua Cheptegei hangi ülke adına yarıştı?|UGA
+spor|82|Atlet Letsile Tebogo hangi ülke adına yarıştı?|BWA
+spor|82|Atlet Frankie Fredericks hangi ülke adına yarıştı?|NAM
+spor|84|Atlet Maria Mutola hangi ülke adına yarıştı?|MOZ
+spor|86|Atlet Kirani James hangi ülke adına yarıştı?|GRD
+spor|92|Atlet Kim Collins hangi ülke adına yarıştı?|KNA
+spor|96|Atlet 2024'te üç adım atlama altını kazanan Thea LaFond hangi ülke adına yarıştı?|DMA
+spor|14|UFC dövüşçüsü Conor McGregor hangi ülkeden?|IRL
+spor|28|Boksör Oleksandr Usyk hangi ülkeden?|UKR
+spor|40|Boksör Gennadiy Golovkin hangi ülkeden?|KAZ
+spor|40|Bisikletçi Tadej Pogačar hangi ülkeden?|SVN
+spor|78|Bisikletçi Biniam Girmay hangi ülkeden?|ERI
+spor|14|Formula 1 pilotu Max Verstappen hangi ülke adına yarışıyor?|NLD
+spor|22|Formula 1 efsanesi Ayrton Senna hangi ülkedendi?|BRA
+spor|40|Formula 1 pilotu Charles Leclerc hangi ülkeden?|MCO
+spor|62|McLaren takımının kurucusu Bruce McLaren hangi ülkedendi?|NZL
+spor|32|Satranç şampiyonu Magnus Carlsen hangi ülkeden?|NOR
+spor|44|Satranç efsanesi Garri Kasparov'un doğduğu Bakü bugün hangi ülkede?|AZE
+spor|58|Satranç şampiyonu José Raúl Capablanca hangi ülkedendi?|CUB
+spor|80|Satranç şampiyonu Bobby Fischer'ın mezarı hangi ülkede?|ISL
+spor|78|2016'da Phelps'i geçip altın kazanan yüzücü Joseph Schooling hangi ülkeden?|SGP
+spor|70|2016'da ülkesine ilk olimpiyat madalyasını getiren judocu Majlinda Kelmendi hangi ülkeden?|UNK
+spor|14|Wimbledon Tenis Turnuvası hangi ülkede yapılır?|GBR
+spor|14|Maracanã Stadyumu hangi ülkede?|BRA
+spor|34|Azteca Stadyumu hangi ülkede?|MEX
+spor|50|İlk Dünya Kupası finalinin oynandığı Centenario Stadyumu hangi ülkede?|URY
+spor|38|Spa-Francorchamps yarış pisti hangi ülkede?|BEL
+spor|36|Suzuka yarış pisti hangi ülkede?|JPN
+spor|48|Dakar Rallisi 2020-2026 arasında hangi ülkede yapıldı?|SAU
+spor|50|1994 Kış Olimpiyatları'nın yapıldığı Lillehammer hangi ülkede?|NOR
+spor|58|At üstünde oynanan buzkaşi hangi ülkenin millî sporu sayılır?|AFG
+spor|62|Hurling hangi ülkenin geleneksel sporu?|IRL
+spor|48|Krav Maga dövüş sistemi hangi ülkenin ordusuyla özdeşleşti?|ISR
+spor|20|Boca Juniors hangi ülkenin kulübü?|ARG
+spor|28|Karabağ futbol kulübü hangi ülkenin liginde oynar?|AZE
+spor|40|El Ehli (Al Ahly), en çok Afrika Şampiyonlar Ligi kazanan kulüp, hangi ülkeden?|EGY
+kultur|50|Rihanna hangi ülkede doğdu?|BRB
+kultur|18|Shakira hangi ülkede doğdu?|COL
+kultur|12|BTS hangi ülkenin müzik grubu?|KOR
+kultur|22|Rammstein hangi ülkenin müzik grubu?|DEU
+kultur|28|Daft Punk hangi ülkenin müzik grubu?|FRA
+kultur|44|AC/DC hangi ülkede kuruldu?|AUS
+kultur|30|U2 hangi ülkenin müzik grubu?|IRL
+kultur|62|Freddie Mercury'nin doğduğu Zanzibar bugün hangi ülkede?|TZA
+kultur|38|Ümmü Gülsüm hangi ülkenin sesiydi?|EGY
+kultur|44|Feyruz hangi ülkenin şarkıcısı?|LBN
+kultur|70|Youssou N'Dour hangi ülkeden?|SEN
+kultur|88|"Yalınayak diva" Cesária Évora hangi ülkeden?|CPV
+kultur|26|Dacia hangi ülkenin otomobil markası?|ROU
+kultur|28|Škoda hangi ülkenin otomobil markası?|CZE
+kultur|36|Spotify hangi ülkede kuruldu?|SWE
+kultur|36|Philips hangi ülkede kuruldu?|NLD
+kultur|24|Gulaş hangi ülkenin yemeği?|HUN
+kultur|36|Haçapuri hangi ülkenin yemeği?|GEO
+kultur|56|Poutine hangi ülkenin yemeği?|CAN
+kultur|44|Pastel de nata hangi ülkenin tatlısı?|PRT
+kultur|40|Minecraft hangi ülkede geliştirildi?|SWE
+kultur|36|The Witcher oyunlarını hangi ülkenin stüdyosu yaptı?|POL
+kultur|48|Clash of Clans'ın yapımcısı Supercell hangi ülkeden?|FIN
+kultur|18|Küçük Prens'in yazarı Saint-Exupéry hangi ülkedendi?|FRA
+kultur|26|Simyacı'nın yazarı Paulo Coelho hangi ülkeden?|BRA
+kultur|36|Uçurtma Avcısı'nın yazarı Khaled Hosseini hangi ülkede doğdu?|AFG
+kultur|28|Masal yazarı Hans Christian Andersen hangi ülkedendi?|DNK
+kultur|52|Yazar İsmail Kadare hangi ülkedendi?|ALB
+bilim|44|Kopernik'in doğduğu Toruń bugün hangi ülkede?|POL
+bilim|56|Linux'un yaratıcısı Linus Torvalds hangi ülkede doğdu?|FIN
+bilim|60|1967'de ilk insan kalp nakli hangi ülkede yapıldı?|ZAF
+bilim|44|Aksolotl doğada hangi ülkede yaşar?|MEX
+bilim|64|ALMA radyo teleskobu hangi ülkede?|CHL
+bilim|82|Nyiragongo Yanardağı hangi ülkede?|COD
+bilim|70|Cotopaxi Yanardağı hangi ülkede?|ECU
+tarih|32|Babil Antik Kenti'nin kalıntıları bugün hangi ülkede?|IRQ
+tarih|40|Persepolis Antik Kenti bugün hangi ülkede?|IRN
+tarih|48|Kartaca'nın kalıntıları bugün hangi ülkede?|TUN
+tarih|42|Palmira Antik Kenti bugün hangi ülkede?|SYR
+tarih|34|Gazi Osman Paşa'nın savunduğu Plevne bugün hangi ülkede?|BGR
+tarih|44|Kanuni'nin öldüğü Zigetvar bugün hangi ülkede?|HUN
+tarih|30|Auschwitz toplama kampı bugün hangi ülkede?|POL
+tarih|72|Austerlitz Savaşı'nın yapıldığı yer bugün hangi ülkede?|CZE
+tarih|58|Simón Bolívar'ın doğduğu şehir bugün hangi ülkede?|VEN
+tarih|70|Kwame Nkrumah hangi ülkenin kurucu lideriydi?|GHA
+cografya|14|Süveyş Kanalı hangi ülkede?|EGY
+cografya|36|Uluru kayası hangi ülkede?|AUS
+cografya|54|Dünyanın en büyük tuz düzlüğü Uyuni hangi ülkede?|BOL
+cografya|46|Ha Long Körfezi hangi ülkede?|VNM
+cografya|44|Paskalya Adası hangi ülkeye bağlı?|CHL
+cografya|22|Mostar Köprüsü hangi ülkede?|BIH
+cografya|46|Kotor Körfezi hangi ülkede?|MNE
+cografya|48|Bled Gölü hangi ülkede?|SVN
+cografya|56|Issık Göl hangi ülkede?|KGZ
+cografya|42|Gobi Çölü'nü Çin'le paylaşan ülke hangisi?|MNG

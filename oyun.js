@@ -4,7 +4,7 @@ const byK=Object.fromEntries(ULKE.map((u,i)=>(u.i=i+1,[u.k,u]))),byId=Object.fro
 const yerNo=p=>YER.findLastIndex(y=>p>=y.min);
 const DERECE=[[950,'Ay efsanesi','Dünya sana küçük geliyor.'],[700,'Astronot','Atlas senden kopya çeker.'],[480,'Pilot','Haritayı ezbere uçuyorsun.'],[280,'Baloncu','Yükseliyorsun, ipi bırakma.'],[110,'Çatı atıcısı','Manzara güzel, biraz daha yukarı.'],[0,'Bar müdavimi','Bir tur daha, bu sefer uzaktan.']];
 const MODLAR=[['gun','Günün turu','Herkese aynı 7 soru'],['hizli','Hızlı tur','Rastgele 7 atış'],['sonsuz','Sınırsız','Bırakana kadar']];
-const KONULAR=[['hepsi','Hepsi'],['cografya','Coğrafya'],['komsu','Komşular'],['baskent','Başkentler'],['tarih','Tarih'],['kultur','Kültür'],['spor','Spor'],['bilim','Bilim'],['bayrak','Bayraklar']];
+const KONULAR=[['hepsi','Hepsi'],['cografya','Coğrafya'],['komsu','Komşular'],['baskent','Başkentler'],['tarih','Tarih'],['kultur','Kültür'],['spor','Spor'],['sinema','Sinema'],['bilim','Bilim'],['bayrak','Bayraklar']];
 const KEY='pixoknow1',SURE=24,$=i=>document.getElementById(i);
 let S={mod:'gun',konu:'hepsi',mute:false,done:{},streak:0,last:null,n:0,sum:0,best:0,seen:{},vur:{}};
 try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
@@ -34,7 +34,7 @@ function kamera(dt){
     cam.k=k1*(kz/k1)**z;cam.cx=lerp(lerp(s.from.cx,.5,q),.5,z);cam.cy=cy1;
     if(!z){cam.lo=lo1;cam.y=y1}else{const sx=(h.lo-lo1)*k1*(1-z),sy=lerp((yh-y1)*k1,-H*.08,z);cam.lo=h.lo-sx/cam.k;cam.y=yh-sy/cam.k}
     return}
-  const w=phase==='home'?(genis?[.71,.46,W*.52/360]:[.5,.285,W*.94/360]):phase==='end'?[.5,.5,W*.9/360]:[.5,genis?.78:.74,Math.min(W*.94,330)/360],k=calm?1:1-Math.exp(-dt*5);
+  const w=phase==='home'?(genis?[.72,.46,W*.5/360]:[.5,.285,W*.94/360]):phase==='end'?[.5,.5,W*.9/360]:[.5,genis?.78:.74,Math.min(W*.94,330)/360],k=calm?1:1-Math.exp(-dt*5);
   cam.lo=lerp(cam.lo,0,k);cam.y=lerp(cam.y,Dunya.ORTA,k);cam.cx=lerp(cam.cx,w[0],k);cam.cy=lerp(cam.cy,w[1],k);cam.k=lerp(cam.k,w[2],k)}
 function once(n,f){if(!shot.ev[n]){shot.ev[n]=1;f()}}
 function sahne(t,dt){
