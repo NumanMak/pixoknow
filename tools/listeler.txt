@@ -1,0 +1,95 @@
+# konu|soru|not|ülke kodları. Birden çok doğru cevabı olan sorular.
+spor|Erkekler Dünya Kupası'nı kazanmış bir ülke söyle|Futbol, 1930-2022|BRA DEU ITA ARG FRA URY ESP GBR
+spor|Erkekler Dünya Kupası'na ev sahipliği yapmış bir ülke söyle|Futbol, 2026 dahil|URY ITA FRA BRA CHE SWE CHL GBR MEX DEU ARG ESP USA KOR JPN ZAF RUS QAT CAN
+spor|Dünya Kupası finali oynayıp hiç kazanamamış bir ülke söyle|Erkek futbolu, 2022'ye kadar. Çekoslovakya iki ülke için de sayılır|NLD HUN SWE HRV CZE SVK
+spor|Dünya Kupası'nda ilk dörde girmiş bir ülke söyle|Erkek futbolu, 1930-2022. SSCB Rusya, Yugoslavya Sırbistan sayılır|URY ARG USA SRB ITA CZE SVK DEU AUT HUN BRA SWE ESP FRA CHL PRT GBR POL BEL BGR HRV NLD TUR KOR MAR RUS
+spor|Erkekler Avrupa Futbol Şampiyonası'nı kazanmış bir ülke söyle|1960-2024. SSCB Rusya sayılır|ESP DEU FRA ITA RUS CZE SVK NLD DNK GRC PRT
+spor|Copa América'yı kazanmış bir ülke söyle|Erkek futbolu, 2024'e kadar|ARG URY BRA CHL PRY PER COL BOL
+spor|Afrika Uluslar Kupası'nı kazanmış bir ülke söyle|Erkek futbolu|EGY CMR GHA NGA CIV DZA COD ZMB TUN SDN SEN ETH MAR ZAF COG
+spor|Yaz Olimpiyatları'na ev sahipliği yapmış bir ülke söyle|1896-2024|GRC FRA USA GBR SWE BEL NLD DEU FIN AUS ITA JPN MEX CAN RUS KOR ESP CHN BRA
+spor|Kış Olimpiyatları'na ev sahipliği yapmış bir ülke söyle|1924-2026, bugünkü sınırlara göre|FRA CHE USA DEU NOR ITA AUT JPN BIH CAN RUS KOR CHN
+spor|2025 Formula 1 takviminde yarışı olan bir ülke söyle|24 yarış|AUS CHN JPN BHR SAU USA ITA MCO ESP CAN AUT GBR BEL HUN NLD AZE SGP MEX BRA QAT ARE
+spor|Formula 1 pilotlar şampiyonu çıkarmış bir ülke söyle|1950-2025|ITA ARG GBR AUS NZL AUT BRA FRA USA ZAF CAN FIN DEU ESP NLD
+spor|Oyuncusu Ballon d'Or kazanmış bir ülke söyle|Erkekler, 1956-2025|GBR FRA ESP ITA DEU NLD PRT RUS UKR CZE HUN DNK BGR LBR BRA ARG HRV
+spor|Erkekler Basketbol Dünya Kupası'nı kazanmış bir ülke söyle|1950-2023. SSCB Rusya, Yugoslavya Sırbistan sayılır|USA SRB ARG BRA ESP RUS DEU
+spor|Erkekler Ragbi Dünya Kupası'nı kazanmış bir ülke söyle|1987-2023|NZL AUS ZAF GBR
+spor|Erkekler 50 over Kriket Dünya Kupası'nı kazanmış bir ülke söyle|1975-2023. Batı Hint Adaları hariç|IND AUS PAK LKA GBR
+kultur|Eurovision'u kazanmış bir ülke söyle|1956-2025. Yugoslavya Hırvatistan sayılır|NLD CHE FRA LUX DNK ITA AUT GBR ESP MCO IRL SWE BEL NOR DEU ISR HRV EST LVA TUR UKR GRC FIN RUS SRB AZE PRT
+kultur|Dünyanın Yeni Yedi Harikası'ndan birine ev sahipliği yapan bir ülke söyle|2007 listesi|CHN JOR ITA PER MEX IND BRA
+kultur|Nobel Edebiyat Ödülü kazanmış bir Latin Amerika ülkesi söyle|2025'e kadar, İspanyolca yazan yazarlar|CHL GTM COL MEX PER
+kultur|Disney tema parkı olan bir ülke söyle|Hong Kong Çin sayılır|USA FRA JPN CHN
+kultur|İspanyolcanın resmî dil olduğu bir ülke söyle|20 ülke|ESP MEX COL ARG PER VEN CHL ECU GTM CUB BOL DOM HND PRY SLV NIC CRI PAN URY GNQ
+kultur|Portekizcenin resmî dillerden biri olduğu bir ülke söyle||PRT BRA AGO MOZ GNB CPV STP TLS GNQ
+kultur|Almancanın resmî dillerden biri olduğu bir ülke söyle|Ülke genelinde|DEU AUT CHE LIE LUX BEL
+kultur|İtalyancanın resmî dillerden biri olduğu bir ülke söyle|Ülke genelinde|ITA CHE SMR VAT
+kultur|Arapçanın resmî dillerden biri olduğu bir ülke söyle||SAU EGY IRQ SYR JOR LBN PSE KWT QAT ARE BHR OMN YEM SDN LBY TUN DZA MAR MRT SOM DJI COM TCD
+kultur|Fransızcanın resmî dillerden biri olduğu bir Avrupa ülkesi söyle||FRA BEL CHE LUX MCO
+kultur|Kiril alfabesi kullanan bir ülke söyle|Tek alfabe olması gerekmez|RUS UKR BLR BGR SRB MKD MNE BIH KAZ KGZ TJK MNG
+kultur|Para birimi euro olan bir ülke söyle|2026, AB dışında kullananlar dahil|AUT BEL HRV CYP EST FIN FRA DEU GRC IRL ITA LVA LTU LUX MLT NLD PRT SVK SVN ESP BGR AND MCO SMR VAT MNE UNK
+kultur|Para biriminin adı "dolar" olan bir ülke söyle|ABD doları kullananlar da sayılır|USA CAN AUS NZL SGP TWN JAM BHS BRB TTO BLZ GUY SUR LBR NAM FJI SLB KIR NRU TUV ATG DMA GRD KNA LCA VCT MHL FSM PLW ECU SLV TLS PAN ZWE
+kultur|Para biriminin adı "dinar" olan bir ülke söyle||DZA BHR IRQ JOR KWT LBY MKD SRB TUN
+kultur|Para biriminin adı "peso" olan bir ülke söyle||ARG CHL COL CUB DOM MEX PHL URY
+kultur|Para biriminin adı "kron" olan bir ülke söyle|Koruna ve krona dahil|DNK NOR SWE ISL CZE
+kultur|Para biriminin adı "rupi" olan bir ülke söyle||IND PAK LKA NPL MUS SYC IDN
+bayrak|Bayrağında hilal olan bir ülke söyle||TUR TUN DZA AZE PAK MYS MDV MRT LBY UZB TKM COM SGP NPL BRN
+bayrak|Bayrağında İskandinav haçı olan bir ülke söyle||DNK SWE NOR FIN ISL
+bayrak|Bayrağında hayvan bulunan bir ülke söyle|Armadakiler ve kuşlar dahil|ALB MEX EGY LKA BTN ZMB UGA PNG DMA KIR GTM KAZ MDA SRB MNE ECU BOL ESP ZWE FJI AND HRV
+bayrak|Bayrağı yalnızca kırmızı ve beyaz olan bir ülke söyle|Bordo tonları dahil|TUR JPN POL DNK AUT CHE CAN IDN MCO GEO TUN SGP PER LVA BHR QAT TON
+bayrak|Bayrağında silah bulunan bir ülke söyle|Kılıç, mızrak, tüfek, top, pala|SAU MOZ OMN AGO LKA KEN SWZ BRB GTM HTI
+bayrak|Bayrağında güneş olan bir ülke söyle||JPN ARG URY NPL MKD KAZ KGZ PHL NAM RWA MWI TWN KIR ATG BGD NER BOL ECU SLV CRI
+bayrak|Bayrağında Birleşik Krallık bayrağı bulunan bir ülke söyle|Kendisi dahil|GBR AUS NZL FJI TUV
+tarih|G7 üyesi bir ülke söyle||USA GBR FRA DEU ITA JPN CAN
+tarih|G20 üyesi bir ülke söyle|Birlikler hariç|ARG AUS BRA CAN CHN FRA DEU IND IDN ITA JPN KOR MEX RUS SAU ZAF TUR GBR USA
+tarih|NATO üyesi bir ülke söyle|32 üye|ALB BEL BGR CAN HRV CZE DNK EST FIN FRA DEU GRC HUN ISL ITA LVA LTU LUX MNE NLD MKD NOR POL PRT ROU SVK SVN ESP SWE TUR GBR USA
+tarih|NATO'nun 1949'daki kurucularından birini söyle|12 ülke|BEL CAN DNK FRA ISL ITA LUX NLD NOR PRT GBR USA
+tarih|Avrupa Birliği üyesi bir ülke söyle|27 üye|AUT BEL BGR HRV CYP CZE DNK EST FIN FRA DEU GRC HUN IRL ITA LVA LTU LUX MLT NLD POL PRT ROU SVK SVN ESP SWE
+tarih|Avrupa Birliği'nin altı kurucusundan birini söyle|1957 Roma Antlaşması|DEU FRA ITA NLD BEL LUX
+tarih|BM Güvenlik Konseyi'nin daimî üyelerinden birini söyle||USA RUS GBR FRA CHN
+tarih|Nükleer silahı olduğu bilinen bir ülke söyle||USA RUS GBR FRA CHN IND PAK PRK ISR
+tarih|OPEC'in beş kurucusundan birini söyle|1960, Bağdat|IRN IRQ KWT SAU VEN
+tarih|BRICS adını veren beş ülkeden birini söyle||BRA RUS IND CHN ZAF
+tarih|Eskiden Sovyetler Birliği'nin parçası olan bir ülke söyle|15 cumhuriyet|RUS UKR BLR MDA EST LVA LTU GEO ARM AZE KAZ KGZ UZB TKM TJK
+tarih|Eskiden Yugoslavya'nın parçası olan bir ülke söyle||SVN HRV BIH SRB MNE MKD UNK
+tarih|Türk Devletleri Teşkilatı üyesi veya gözlemcisi bir ülke söyle||TUR AZE KAZ KGZ UZB HUN TKM
+tarih|ASEAN üyesi bir ülke söyle|Güneydoğu Asya|IDN MYS PHL SGP THA BRN VNM LAO MMR KHM TLS
+tarih|Avrupa'da monarşiyle yönetilen bir ülke söyle|Prenslikler ve dükalık dahil|GBR ESP NLD BEL DNK NOR SWE MCO LIE LUX AND VAT
+tarih|Asya'da monarşiyle yönetilen bir ülke söyle|Sultanlık ve emirlikler dahil|JPN THA KHM MYS BTN BRN SAU JOR KWT QAT BHR OMN ARE
+tarih|Bir dönem Osmanlı yönetiminde kalmış bir Avrupa ülkesi söyle|Topraklarının bir kısmı yeter|GRC BGR SRB BIH MKD ALB MNE UNK ROU HUN HRV MDA UKR SVK CYP TUR RUS
+tarih|Bir dönem Osmanlı yönetiminde kalmış bir Afrika ülkesi söyle|Topraklarının bir kısmı yeter|EGY LBY TUN DZA SDN ERI SOM DJI ETH
+tarih|Eski Fransız sömürgesi bir Afrika ülkesi söyle|Himaye ve manda bölgeleri dahil|DZA TUN MAR SEN MLI NER TCD BFA CIV BEN TGO CMR GIN MRT GAB COG CAF DJI COM MDG
+tarih|Eski Portekiz sömürgesi bir ülke söyle||BRA AGO MOZ GNB CPV STP TLS
+tarih|I. Dünya Savaşı'nda İttifak Devletleri'nin bugünkü karşılığı bir ülke söyle|Avusturya-Macaristan iki ülke sayılır|TUR DEU AUT HUN BGR
+tarih|II. Dünya Savaşı'nda Üçlü Pakt'a katılmış bir ülke söyle||DEU ITA JPN HUN ROU BGR SVK HRV
+cografya|Ekvator çizgisinin geçtiği bir ülke söyle|Karasuları dahil|STP GAB COG COD UGA KEN SOM MDV IDN KIR ECU COL BRA
+cografya|Akdeniz'e kıyısı olan bir ülke söyle|Adriyatik ve Ege dahil|ESP FRA MCO ITA SVN HRV BIH MNE ALB GRC TUR SYR LBN ISR PSE EGY LBY TUN DZA MAR MLT CYP
+cografya|Karadeniz'e kıyısı olan bir ülke söyle||TUR BGR ROU UKR RUS GEO
+cografya|Hazar Denizi'ne kıyısı olan bir ülke söyle||RUS KAZ TKM IRN AZE
+cografya|Baltık Denizi'ne kıyısı olan bir ülke söyle||SWE FIN RUS EST LVA LTU POL DEU DNK
+cografya|Kızıldeniz'e kıyısı olan bir ülke söyle|Akabe Körfezi dahil|EGY SDN ERI DJI SAU YEM ISR JOR
+cografya|Basra Körfezi'ne kıyısı olan bir ülke söyle||IRN IRQ KWT SAU BHR QAT ARE OMN
+cografya|Kuzey Denizi'ne kıyısı olan bir ülke söyle||GBR NOR DNK DEU NLD BEL FRA
+cografya|Tuna Nehri'nin geçtiği bir ülke söyle|Sınır oluşturduğu yerler dahil|DEU AUT SVK HUN HRV SRB ROU BGR MDA UKR
+cografya|Ren Nehri'nin geçtiği bir ülke söyle|Sınır oluşturduğu yerler dahil|CHE LIE AUT DEU FRA NLD
+cografya|Nil havzasında toprağı olan bir ülke söyle||EGY SDN SSD ETH UGA KEN TZA RWA BDI COD ERI
+cografya|Mekong Nehri'nin geçtiği bir ülke söyle||CHN MMR LAO THA KHM VNM
+cografya|Amazon yağmur ormanlarında toprağı olan bir ülke söyle|Fransız Guyanası Fransa sayılır|BRA PER COL VEN ECU BOL GUY SUR FRA
+cografya|And Dağları'nın geçtiği bir ülke söyle||ARG BOL CHL COL ECU PER VEN
+cografya|Alp Dağları'nda toprağı olan bir ülke söyle||FRA CHE MCO ITA LIE AUT DEU SVN
+cografya|Himalayalar'da toprağı olan bir ülke söyle||IND NPL BTN CHN PAK
+cografya|Sahra Çölü'nde toprağı olan bir ülke söyle||DZA TCD EGY LBY MLI MRT MAR NER SDN TUN
+cografya|Kuzey Kutup Dairesi'nin geçtiği bir ülke söyle|Grönland Danimarka sayılır|NOR SWE FIN RUS USA CAN DNK ISL
+cografya|8000 metreyi aşan bir zirvesi olan bir ülke söyle|Sınırdaki zirveler dahil|NPL CHN PAK IND
+cografya|Hem Avrupa'da hem Asya'da toprağı olan bir ülke söyle||TUR RUS KAZ AZE GEO
+cografya|Orta Amerika'da bir ülke söyle|Meksika ve Karayipler hariç|BLZ GTM HND SLV NIC CRI PAN
+cografya|Güney Amerika'da bir ülke söyle|12 ülke|BRA ARG CHL PER COL VEN ECU BOL PRY URY GUY SUR
+cografya|Karayipler'de bir ada ülkesi söyle||CUB JAM HTI DOM BHS BRB TTO ATG DMA GRD KNA LCA VCT
+cografya|Arap Yarımadası'nda bir ülke söyle||SAU YEM OMN ARE QAT BHR KWT
+cografya|Nüfusu 100 milyonu aşan bir ülke söyle||IND CHN USA IDN PAK NGA BRA BGD RUS ETH MEX JPN PHL EGY COD VNM
+cografya|Nüfusu 100 binin altında olan bir ülke söyle||VAT NRU TUV PLW SMR MCO LIE MHL KNA DMA AND ATG
+cografya|Trafiğin soldan aktığı bir ülke söyle||GBR IRL CYP MLT JPN AUS NZL IND PAK BGD LKA NPL BTN THA MYS SGP IDN BRN TLS PNG ZAF NAM BWA ZWE ZMB MWI MOZ TZA UGA KEN LSO SWZ MUS SYC MDV GUY SUR JAM BHS BRB TTO ATG DMA GRD KNA LCA VCT FJI SLB TON TUV KIR NRU WSM
+bilim|Kendi roketiyle yörüngeye uydu çıkarmış bir ülke söyle|SSCB Rusya sayılır|RUS USA FRA JPN CHN GBR IND ISR IRN PRK KOR
+bilim|Ay'a yumuşak iniş yapmış bir ülke söyle|SSCB Rusya sayılır|RUS USA CHN IND JPN
+bilim|Doğada penguen yaşayan bir ülke söyle|Denizaşırı topraklar hariç|ZAF NAM ARG CHL PER ECU AUS NZL
+bilim|Doğada kaplan yaşayan bir ülke söyle||IND BGD NPL BTN RUS CHN IDN MYS THA MMR
+bilim|Doğada goril yaşayan bir ülke söyle||COD COG GAB CMR CAF GNQ NGA RWA UGA AGO
+bilim|Doğada Asya fili yaşayan bir ülke söyle||IND LKA NPL BTN BGD MMR THA LAO KHM VNM CHN MYS IDN

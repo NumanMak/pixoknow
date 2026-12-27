@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Pixoknow</title>
+<meta name="claude:search" content="Türkçe pixel genel kültür oyunu. Oyuncu sorunun cevabı olan ülkeyi yazar, dart pixel dünya haritasında o ülkeye saplanır. Zor cevapta atış daha uzaktan yapılır: bar, çatı, balon, uçak, stratosfer, uzay, Ay. Trivia, quiz, geography game, bilgi yarışması.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><path fill='%23215179' d='M5 1h6v1h2v1h1v2h1v6h-1v2h-1v1h-2v1H5v-1H3v-1H2v-2H1V5h1V3h1V2h2z'/><path fill='%235d8a4e' d='M4 4h4v3H6v2H4zM9 8h4v3h-3z'/><path fill='%23f97316' d='M8 6h2V4h2V2h3v3h-2v2h-2v1H8z'/></svg>">
+<meta name="description" content="Pixel genel kültür oyunu. Ülkeyi bil, dartı dünyaya sapla. Cevap zorlaştıkça uzaktan atarsın: bardan Ay'a kadar.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Jersey+10&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world" aria-hidden="true"></canvas>
+
+<main id="home" class="scr"><div class="wrap">
+  <header><h1 class="logo">Pixoknow</h1><p class="tag">Ülkeyi bil, dartı dünyaya sapla.</p></header>
+  <section class="panel">
+    <h2>Oyun</h2><div class="opts" id="modes" role="radiogroup" aria-label="Oyun"></div>
+    <h2>Konu</h2><div class="opts topics" id="topics" role="radiogroup" aria-label="Konu"></div>
+    <p class="fine" id="note"></p>
+  </section>
+  <div class="go"><button class="btn main" id="play"></button></div>
+  <section class="panel stats" id="stats" aria-label="İstatistiklerin"></section>
+  <section class="panel"><h2>Nasıl oynanır</h2><ul>
+    <li>Her sorunun cevabı bir ülke. 24 saniyen var, listede olmayan ülke 3 saniye götürür.</li>
+    <li>Cevap ne kadar zorsa o kadar uzaktan atarsın: bar, çatı, balon, uçak, stratosfer, uzay, Ay.</li>
+    <li>Uzaktan atış puanı katlar. Ay'dan atış x3.</li>
+    <li>Vurduğun ülkeler haritada turuncu kalır. Bilemezsen dart doğru ülkeyi gösterir, puan gelmez. Hedef hepsini boyamak.</li></ul></section>
+</div></main>
+
+<section id="game" class="scr" hidden>
+  <div class="top"><span class="logo">Pixoknow</span><button class="btn" id="snd"></button><button class="btn" id="quit"></button></div>
+  <div class="hud"><div><small>İsabet</small><b id="made">0</b></div><div class="clock"><b id="clock">24</b><small id="pn"></small></div><div><small>Puan</small><b id="score">0</b></div></div>
+  <div class="spots" id="spots" role="img"></div>
+  <div class="panel" id="ask">
+    <h2 id="q"></h2><p id="sub"></p>
+    <form id="f"><input id="ans" aria-label="Cevabın" placeholder="ülke yaz" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" maxlength="40"><button class="btn main">Fırlat</button></form>
+    <div class="under"><p id="msg" role="status"></p><button class="btn" id="skip">Pas</button></div>
+  </div>
+  <div id="res" hidden><div id="rt" role="status"></div><div id="rp"></div><div class="low"><p id="ra"></p><p id="rd"></p><button class="btn main" id="next"></button></div></div>
+</section>
+
+<section id="end" class="scr" hidden><div class="ew">
+  <div class="big"><p class="tag" id="et"></p><div id="total"></div><h2 id="verdict"></h2><p id="vt"></p></div>
+  <div class="acts"><button class="btn main" id="again"></button><button class="btn" id="share">Sonucu kopyala</button><button class="btn" id="menu">Ana ekran</button></div>
+  <div class="panel"><h2>Atış atış</h2><div id="log"></div></div>
+</div></section>
+
+<script src="veri.js"></script>
+<script src="esles.js"></script>
+<script src="dunya.js"></script>
+<script src="oyun.js"></script>
+</body>
+</html>

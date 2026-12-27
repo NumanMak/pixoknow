@@ -1,0 +1,204 @@
+# konu|zorluk 1-100|soru|ülke kodu. Tek doğru cevabı olan sorular.
+kultur|4|Eyfel Kulesi hangi ülkede?|FRA
+kultur|5|Pizza Napoletana hangi ülkeden çıktı?|ITA
+kultur|8|Kolezyum hangi ülkede?|ITA
+kultur|10|Tac Mahal hangi ülkede?|IND
+kultur|9|Suşi hangi ülkenin mutfağıyla özdeşleşti?|JPN
+kultur|22|Machu Picchu hangi ülkede?|PER
+kultur|28|Petra Antik Kenti hangi ülkede?|JOR
+kultur|34|Angkor Vat tapınağı hangi ülkede?|KHM
+kultur|14|Taco ve guacamole hangi ülkenin mutfağından?|MEX
+kultur|24|Kimchi hangi ülkenin geleneksel yemeği?|KOR
+kultur|38|Pho çorbası hangi ülkenin yemeği?|VNM
+kultur|48|Ceviche'yi millî yemeği sayan, 28 Haziran'ı ceviche günü ilan eden ülke hangisi?|PER
+kultur|26|Paella hangi ülkenin yemeği?|ESP
+kultur|52|Hamlet'in geçtiği Elsinore Kalesi hangi ülkede?|DNK
+kultur|18|Don Kişot'un yazarı Cervantes hangi ülkeden?|ESP
+kultur|20|Suç ve Ceza'nın yazarı Dostoyevski hangi ülkeden?|RUS
+kultur|42|Yüzyıllık Yalnızlık'ın yazarı Gabriel García Márquez hangi ülkeden?|COL
+kultur|44|Dönüşüm'ün yazarı Franz Kafka'nın doğduğu şehir bugün hangi ülkede?|CZE
+kultur|46|Ulysses'in yazarı James Joyce hangi ülkede doğdu?|IRL
+kultur|58|Pablo Neruda hangi ülkenin şairiydi?|CHL
+kultur|64|Parçalanma romanının yazarı Chinua Achebe hangi ülkeden?|NGA
+kultur|72|İvo Andriç'in romanındaki Drina Köprüsü bugün hangi ülkede?|BIH
+kultur|68|Gün Olur Asra Bedel'in yazarı Cengiz Aytmatov hangi ülkede doğdu?|KGZ
+kultur|80|Jorge Luis Borges'in mezarı hangi ülkede?|CHE
+kultur|24|Vincent van Gogh hangi ülkede doğdu?|NLD
+kultur|22|Pablo Picasso hangi ülkede doğdu?|ESP
+kultur|36|Frida Kahlo hangi ülkeden?|MEX
+kultur|34|Çığlık tablosunun ressamı Edvard Munch hangi ülkeden?|NOR
+kultur|54|Ressam René Magritte hangi ülkeden?|BEL
+kultur|66|Ressam Fernando Botero hangi ülkede doğdu?|COL
+kultur|26|Mozart'ın doğduğu Salzburg bugün hangi ülkede?|AUT
+kultur|46|Frédéric Chopin hangi ülkede doğdu?|POL
+kultur|60|Besteci Jean Sibelius hangi ülkeden?|FIN
+kultur|56|Peer Gynt süitlerinin bestecisi Edvard Grieg hangi ülkeden?|NOR
+kultur|28|Bob Marley hangi ülkede doğdu?|JAM
+kultur|32|ABBA hangi ülkenin grubu?|SWE
+kultur|24|Tango hangi ülkeyle özdeşleşti? (Buenos Aires)|ARG
+kultur|40|Fado müziği hangi ülkeye ait?|PRT
+kultur|62|Björk hangi ülkeden?|ISL
+kultur|30|LEGO hangi ülkede kuruldu?|DNK
+kultur|22|IKEA hangi ülkede kuruldu?|SWE
+kultur|36|Nokia hangi ülkenin şirketi?|FIN
+kultur|26|Samsung hangi ülkenin şirketi?|KOR
+kultur|60|Skype'ın yazılımı hangi Baltık ülkesinde geliştirildi?|EST
+kultur|30|Yüzüklerin Efendisi filmleri hangi ülkede çekildi?|NZL
+kultur|32|Parazit filminin yönetmeni Bong Joon-ho hangi ülkeden?|KOR
+kultur|70|Yönetmen Abbas Kiyarüstemi hangi ülkeden?|IRN
+kultur|50|Red Bull'un merkezi hangi ülkede?|AUT
+kultur|40|Atomium anıtı hangi ülkede?|BEL
+kultur|46|Petronas Kuleleri hangi ülkede?|MYS
+kultur|14|Burj Khalifa hangi ülkede?|ARE
+kultur|74|Kaya oyma kiliseleriyle ünlü Lalibela hangi ülkede?|ETH
+kultur|84|Bir zamanlar bilim merkezi olan Timbuktu hangi ülkede?|MLI
+kultur|86|Budist anıtı Borobudur hangi ülkede?|IDN
+kultur|78|Bagan tapınakları hangi ülkede?|MMR
+kultur|85|Meroe piramitleri hangi ülkede?|SDN
+kultur|66|Registan Meydanı hangi ülkede?|UZB
+kultur|94|Yüzen antik kent Nan Madol hangi ülkede?|FSM
+tarih|6|Piramitler ve firavunlar denince akla gelen ülke hangisi?|EGY
+tarih|24|Nelson Mandela hangi ülkenin cumhurbaşkanıydı?|ZAF
+tarih|30|1986'daki Çernobil kazasının yeri bugün hangi ülkede?|UKR
+tarih|34|Napolyon'un kesin yenilgiye uğradığı Waterloo bugün hangi ülkede?|BEL
+tarih|36|1914'te Arşidük Franz Ferdinand'ın vurulduğu şehir bugün hangi ülkede?|BIH
+tarih|32|Mustafa Kemal Atatürk'ün doğduğu Selanik bugün hangi ülkede?|GRC
+tarih|40|Trablusgarp Savaşı bugünkü hangi ülkenin topraklarında başladı?|LBY
+tarih|44|Mohaç Meydan Muharebesi'nin yapıldığı yer bugün hangi ülkede?|HUN
+tarih|42|I. Murad'ın şehit düştüğü Kosova Savaşı'nın yeri bugün hangi ülkede?|UNK
+tarih|56|1396'da Niğbolu Savaşı'nın yapıldığı yer bugün hangi ülkede?|BGR
+tarih|58|Mercidabık Savaşı'nın yapıldığı yer bugün hangi ülkede?|SYR
+tarih|62|Timur'un mezarı bugün hangi ülkede?|UZB
+tarih|50|1950'de Türk Tugayı'nın savaştığı Kunuri bugün hangi ülkede?|PRK
+tarih|70|Orhun Yazıtları bugün hangi ülkede?|MNG
+tarih|46|Ahmed Yesevi Türbesi bugün hangi ülkede?|KAZ
+tarih|48|Truva'yı kazan Schliemann hangi ülkede doğdu?|DEU
+tarih|20|Çin Seddi hangi ülkede?|CHN
+tarih|28|Fidel Castro hangi ülkeyi yönetti?|CUB
+tarih|38|Che Guevara hangi ülkede doğdu?|ARG
+tarih|64|Che Guevara hangi ülkede öldürüldü?|BOL
+tarih|26|Mahatma Gandhi hangi ülkenin bağımsızlık önderiydi?|IND
+tarih|40|Kristof Kolomb'un seferini destekleyen krallık bugün hangi ülke?|ESP
+tarih|54|Ümit Burnu'nu dolaşıp Hindistan'a varan Vasco da Gama hangi ülkeden?|PRT
+tarih|60|Macellan'ın öldürüldüğü Mactan Adası bugün hangi ülkede?|PHL
+tarih|68|Kızıl Kmerler hangi ülkeyi yönetti?|KHM
+tarih|56|1994'te Tutsilere yönelik soykırım hangi ülkede yaşandı?|RWA
+tarih|52|1893'te kadınlara ülke çapında seçme hakkı veren ilk ülke hangisi?|NZL
+tarih|82|Köle isyanıyla bağımsızlığını kazanan ilk ülke hangisi? (1804)|HTI
+tarih|76|İkinci Boer Savaşı bugünkü hangi ülkede yapıldı?|ZAF
+tarih|78|Adua Savaşı'nda İtalya'yı yenen ülke hangisi? (1896)|ETH
+tarih|72|1974'te Karanfil Devrimi hangi ülkede oldu?|PRT
+tarih|66|1989'da Kadife Devrim'in başladığı Prag bugün hangi ülkede?|CZE
+tarih|84|1864'te Habsburglu Maximilian hangi ülkenin imparatoru oldu?|MEX
+tarih|80|Azat edilmiş Amerikalı kölelerin yerleştiği, 1847'de bağımsız olan ülke hangisi?|LBR
+tarih|88|Thomas Sankara hangi ülkenin lideriydi?|BFA
+tarih|90|1948'de ordusunu kaldıran Orta Amerika ülkesi hangisi?|CRI
+tarih|86|Patrice Lumumba hangi ülkenin ilk başbakanıydı?|COD
+tarih|92|1943'teki Tarawa Muharebesi'nin yapıldığı atol bugün hangi ülkede?|KIR
+tarih|95|Nükleer denemelerin yapıldığı Bikini Atolü bugün hangi ülkede?|MHL
+spor|6|Lionel Messi hangi ülkenin millî takımında oynadı?|ARG
+spor|7|Cristiano Ronaldo hangi ülkenin millî takımında oynadı?|PRT
+spor|18|Luka Modrić hangi ülkenin millî takımında oynadı?|HRV
+spor|20|Mohamed Salah hangi ülkeden?|EGY
+spor|28|Usain Bolt hangi ülkeden?|JAM
+spor|26|Didier Drogba hangi ülkenin millî takımında oynadı?|CIV
+spor|34|Jay-Jay Okocha hangi ülkenin millî takımında oynadı?|NGA
+spor|30|Gheorghe Hagi hangi ülkeden?|ROU
+spor|36|Fernando Muslera hangi ülkenin millî takımında oynadı?|URY
+spor|24|Alex de Souza hangi ülkede doğdu?|BRA
+spor|40|Pierre van Hooijdonk hangi ülkenin millî takımında oynadı?|NLD
+spor|22|Novak Djokovic hangi ülkeden?|SRB
+spor|20|Roger Federer hangi ülkeden?|CHE
+spor|32|Nikola Jokić hangi ülkeden?|SRB
+spor|34|Luka Dončić hangi ülkeden?|SVN
+spor|30|Giannis Antetokounmpo hangi ülkenin millî takımında oynuyor?|GRC
+spor|58|Hakeem Olajuwon hangi ülkede doğdu?|NGA
+spor|70|Dikembe Mutombo hangi ülkede doğdu?|COD
+spor|50|Naim Süleymanoğlu hangi ülkede doğdu?|BGR
+spor|44|Sumo güreşi hangi ülkenin geleneksel sporu?|JPN
+spor|42|Taekwondo hangi ülkede doğdu?|KOR
+spor|54|Capoeira hangi ülkede doğdu?|BRA
+spor|66|Muay Thai hangi ülkenin dövüş sporu?|THA
+spor|62|Maraton efsanesi Eliud Kipchoge hangi ülkeden?|KEN
+spor|68|Uzun mesafe efsanesi Haile Gebrselassie hangi ülkeden?|ETH
+spor|20|2002 Dünya Kupası'nda üçüncü olan ülke hangisi?|TUR
+spor|48|Björn Borg hangi ülkeden?|SWE
+spor|60|Nadia Comăneci hangi ülke adına yarıştı?|ROU
+spor|74|Boks efsanesi Manny Pacquiao hangi ülkeden?|PHL
+spor|76|George Weah hangi ülkenin cumhurbaşkanı oldu?|LBR
+spor|64|Son Heung-min hangi ülkeden?|KOR
+spor|82|2020 Tokyo'da erkekler 100 metreyi kazanan Marcell Jacobs hangi ülke adına koştu?|ITA
+spor|78|Kadınlar üç adım atlamada dünya rekortmeni Yulimar Rojas hangi ülkeden?|VEN
+spor|88|2016'da ragbi 7'lide ülkesine ilk olimpiyat altınını getiren Pasifik ülkesi hangisi?|FJI
+spor|90|NBA'in uzun pivotlarından Manute Bol'un doğduğu yer bugün hangi ülkede?|SSD
+spor|86|2024 Paris'te 100 metreyi kazanan Julien Alfred hangi ülkeden?|LCA
+bilim|12|Neil Armstrong hangi ülkenin astronotuydu?|USA
+bilim|16|Uzaya çıkan ilk insan Yuri Gagarin'in doğduğu yer bugün hangi ülkede?|RUS
+bilim|14|Kanguru denince akla gelen ülke hangisi?|AUS
+bilim|20|Dev panda doğada yalnızca hangi ülkede yaşar?|CHN
+bilim|44|Marie Curie hangi ülkede doğdu?|POL
+bilim|42|Nikola Tesla'nın doğduğu Smiljan köyü bugün hangi ülkede?|HRV
+bilim|24|Albert Einstein hangi ülkede doğdu?|DEU
+bilim|22|Isaac Newton hangi ülkede doğdu?|GBR
+bilim|30|Galileo Galilei hangi ülkede doğdu?|ITA
+bilim|48|Alfred Nobel hangi ülkede doğdu?|SWE
+bilim|60|Atom modeliyle tanınan Niels Bohr hangi ülkeden?|DNK
+bilim|56|Penisilini bulan Alexander Fleming hangi ülkedendi?|GBR
+bilim|58|Kalıtımın babası Mendel'in bezelye yetiştirdiği Brno bugün hangi ülkede?|CZE
+bilim|64|Çekirdek fiziğinin öncüsü Ernest Rutherford hangi ülkede doğdu?|NZL
+bilim|46|Rubik küpünün mucidi hangi ülkeden?|HUN
+bilim|38|CERN'in merkezi hangi ülkede?|CHE
+bilim|52|Baykonur Uzay Üssü hangi ülkede?|KAZ
+bilim|40|Komodo ejderi doğada hangi ülkede yaşar?|IDN
+bilim|36|Lemurlar doğada hangi ülkede yaşar?|MDG
+bilim|44|Darwin'in incelediği Galapagos Adaları hangi ülkeye ait?|ECU
+bilim|34|Kivi kuşu hangi ülkenin simgesi?|NZL
+bilim|50|Dodo kuşu hangi ülkede yaşarken yok oldu?|MUS
+bilim|54|Dünyanın en kurak yerlerinden Atacama Çölü hangi ülkede?|CHL
+bilim|32|Everest'in güney yüzü hangi ülkede?|NPL
+bilim|46|Afrika'nın en yüksek dağı Kilimanjaro hangi ülkede?|TZA
+bilim|50|Angel Şelalesi hangi ülkede?|VEN
+bilim|72|1815'te patlayıp "yazsız yıl"a yol açan Tambora Yanardağı hangi ülkede?|IDN
+bilim|62|2010'da uçuşları durduran Eyjafjallajökull Yanardağı hangi ülkede?|ISL
+bilim|66|Tükenmez kalemin mucidi László Bíró hangi ülkede doğdu?|HUN
+bilim|76|El-Harezmi'nin adının geldiği Harezm'deki Hive bugün hangi ülkede?|UZB
+bilim|70|İbn Sina'nın doğduğu Buhara yakınları bugün hangi ülkede?|UZB
+bilim|80|"Lucy" fosili hangi ülkede bulundu?|ETH
+bilim|84|Matematikçi Ramanujan hangi ülkede doğdu?|IND
+bilim|87|Erta Ale lav gölü hangi ülkede?|ETH
+bilim|85|"Cehennem Kapısı" denen Derweze gaz krateri hangi ülkede?|TKM
+bilim|90|Okapinin doğada yaşadığı tek ülke hangisi?|COD
+bilim|93|Fosfat madenciliğiyle zengin olup sonra yoksullaşan Pasifik adası ülkesi hangisi?|NRU
+bilim|91|Ejder kanı ağacıyla ünlü Sokotra Adası hangi ülkeye ait?|YEM
+cografya|10|Venedik hangi ülkede?|ITA
+cografya|26|Yüzölçümü en büyük ülke hangisi?|RUS
+cografya|28|Yüzölçümü en küçük ülke hangisi?|VAT
+cografya|36|Titikaka Gölü'nü Peru'yla paylaşan ülke hangisi?|BOL
+cografya|46|Fransa ile İspanya arasındaki küçük prenslik hangisi?|AND
+cografya|52|Tamamen Güney Afrika'yla çevrili ülke hangisi?|LSO
+cografya|54|Vatikan dışında tamamen İtalya'yla çevrili ülke hangisi?|SMR
+cografya|40|Bali Adası hangi ülkede?|IDN
+cografya|42|Zanzibar hangi ülkeye bağlı?|TZA
+cografya|38|Sicilya hangi ülkeye ait?|ITA
+cografya|44|Transilvanya hangi ülkede?|ROU
+cografya|48|Tazmanya hangi ülkeye bağlı?|AUS
+cografya|50|Grönland hangi krallığa bağlı?|DNK
+cografya|56|Afrika'nın yüzölçümü en büyük ülkesi hangisi?|DZA
+cografya|58|Victoria Şelalesi'ni Zimbabve'yle paylaşan ülke hangisi?|ZMB
+cografya|62|Okavango Deltası hangi ülkede?|BWA
+cografya|60|Denize kıyısı olmayan en büyük ülke hangisi?|KAZ
+cografya|74|Dünyanın en yeni BM üyesi hangisi? (2011)|SSD
+cografya|78|Resmî dili İngilizce olan tek Güney Amerika ülkesi hangisi?|GUY
+cografya|80|Resmî dili Felemenkçe olan Güney Amerika ülkesi hangisi?|SUR
+cografya|70|Ohri Gölü'nü Arnavutluk'la paylaşan ülke hangisi?|MKD
+cografya|72|Hispanyola Adası'nı Haiti'yle paylaşan ülke hangisi?|DOM
+cografya|82|Tek kara komşusu Senegal olan ülke hangisi?|GMB
+cografya|84|Tek kara komşusu Endonezya olan ve 2002'de bağımsız olan ülke hangisi?|TLS
+cografya|89|Eski adı Svaziland olan ülke hangisi?|SWZ
+cografya|76|Eski adı Seylan olan ülke hangisi?|LKA
+cografya|66|Eski adı Habeşistan olan ülke hangisi?|ETH
+cografya|83|Eski adı Yukarı Volta olan ülke hangisi?|BFA
+cografya|87|Eski adı Dahomey olan ülke hangisi?|BEN
+cografya|75|Eski adı Rodezya olan ülke hangisi?|ZWE
+cografya|96|Eski adı Ellice Adaları olan ülke hangisi?|TUV
+cografya|94|Eski adı Yeni Hebridler olan ülke hangisi?|VUT

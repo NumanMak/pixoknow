@@ -1,0 +1,198 @@
+# kod|ad|başkent|diğer yazılışlar. Sıra önemli: en bilinenden en az bilinene. Nadirlik puanı buradan çıkar.
+TUR|Türkiye|Ankara|tc,turkey
+USA|Amerika Birleşik Devletleri|Washington|abd,amerika,usa,birleşik devletler
+DEU|Almanya|Berlin|germany
+FRA|Fransa|Paris|france
+GBR|Birleşik Krallık|Londra|ingiltere,britanya,büyük britanya,iskoçya,galler,uk
+ITA|İtalya|Roma|italy
+ESP|İspanya|Madrid|spain
+RUS|Rusya|Moskova|russia,rusya federasyonu
+CHN|Çin|Pekin|çin halk cumhuriyeti,china
+JPN|Japonya|Tokyo|japan
+BRA|Brezilya|Brasilia|brasil,brazil
+GRC|Yunanistan|Atina|greece
+ARG|Arjantin|Buenos Aires|argentina
+IND|Hindistan|Yeni Delhi|india
+IRN|İran|Tahran|
+AZE|Azerbaycan|Bakü|azerbaijan
+EGY|Mısır|Kahire|egypt
+CAN|Kanada|Ottawa|canada
+AUS|Avustralya|Canberra|australia
+NLD|Hollanda|Amsterdam|felemenk,netherlands
+PRT|Portekiz|Lizbon|portugal
+KOR|Güney Kore|Seul|kore,kore cumhuriyeti
+SAU|Suudi Arabistan|Riyad|suudi,arabistan
+IRQ|Irak|Bağdat|iraq
+SYR|Suriye|Şam|syria
+BGR|Bulgaristan|Sofya|bulgaria
+MEX|Meksika|Meksiko|mexico
+UKR|Ukrayna|Kiev|ukraine
+CHE|İsviçre|Bern|switzerland
+SWE|İsveç|Stockholm|sweden
+BEL|Belçika|Brüksel|belgium
+AUT|Avusturya|Viyana|austria
+ISR|İsrail|Kudüs|israel
+POL|Polonya|Varşova|poland
+NOR|Norveç|Oslo|norway
+ARE|Birleşik Arap Emirlikleri|Abu Dabi|bae,emirlikler,dubai
+QAT|Katar|Doha|qatar
+GEO|Gürcistan|Tiflis|georgia
+ROU|Romanya|Bükreş|romania
+HRV|Hırvatistan|Zagreb|croatia
+SRB|Sırbistan|Belgrad|serbia
+DNK|Danimarka|Kopenhag|denmark
+FIN|Finlandiya|Helsinki|finland
+HUN|Macaristan|Budapeşte|hungary
+PAK|Pakistan|İslamabad|
+PSE|Filistin|Ramallah|palestine
+AFG|Afganistan|Kabil|
+KAZ|Kazakistan|Astana|kazakhstan
+MAR|Fas|Rabat|morocco
+PRK|Kuzey Kore|Pyongyang|
+CZE|Çekya|Prag|çek cumhuriyeti,çek
+IRL|İrlanda|Dublin|ireland
+BIH|Bosna-Hersek|Saraybosna|bosna,bosna ve hersek
+ARM|Ermenistan|Erivan|armenia
+CYP|Kıbrıs|Lefkoşa|güney kıbrıs,kıbrıs cumhuriyeti,cyprus
+ZAF|Güney Afrika|Pretoria|güney afrika cumhuriyeti
+TUN|Tunus|Tunus|tunisia
+DZA|Cezayir|Cezayir|algeria
+LBY|Libya|Trablus|
+NGA|Nijerya|Abuja|nigeria
+SEN|Senegal|Dakar|
+COL|Kolombiya|Bogota|colombia
+CUB|Küba|Havana|cuba
+URY|Uruguay|Montevideo|
+ISL|İzlanda|Reykjavik|iceland
+THA|Tayland|Bangkok|thailand
+IDN|Endonezya|Cakarta|indonesia
+ALB|Arnavutluk|Tiran|albania
+MKD|Kuzey Makedonya|Üsküp|makedonya
+SVK|Slovakya|Bratislava|slovakia
+SVN|Slovenya|Ljubljana|slovenia
+UZB|Özbekistan|Taşkent|
+UNK|Kosova|Priştine|kosovo
+LBN|Lübnan|Beyrut|lebanon
+JOR|Ürdün|Amman|jordan
+KWT|Kuveyt|Kuveyt|kuwait
+NZL|Yeni Zelanda|Wellington|new zealand
+VNM|Vietnam|Hanoi|
+CHL|Şili|Santiago|chile
+PER|Peru|Lima|
+GHA|Gana|Akra|ghana
+CMR|Kamerun|Yaounde|cameroon
+CIV|Fildişi Sahili|Yamoussoukro|fildişi,fildişi kıyısı,cote divoire
+SOM|Somali|Mogadişu|
+ETH|Etiyopya|Addis Ababa|ethiopia
+KEN|Kenya|Nairobi|
+VEN|Venezuela|Karakas|
+PHL|Filipinler|Manila|filipin,philippines
+MYS|Malezya|Kuala Lumpur|malaysia
+SGP|Singapur|Singapur|singapore
+MNE|Karadağ|Podgorica|montenegro
+MDA|Moldova|Kişinev|moldovya
+BLR|Belarus|Minsk|beyaz rusya
+LTU|Litvanya|Vilnius|lithuania
+EST|Estonya|Tallinn|estonia
+LVA|Letonya|Riga|latvia
+TKM|Türkmenistan|Aşkabat|
+KGZ|Kırgızistan|Bişkek|
+MNG|Moğolistan|Ulan Batur|mongolia
+YEM|Yemen|Sana|
+SDN|Sudan|Hartum|
+LUX|Lüksemburg|Lüksemburg|luxembourg
+MCO|Monako|Monako|monaco
+VAT|Vatikan|Vatikan|vatican
+ECU|Ekvador|Quito|ecuador
+PRY|Paraguay|Asunción|
+BOL|Bolivya|Sucre|bolivia
+JAM|Jamaika|Kingston|jamaica
+MLT|Malta|Valletta|
+TWN|Tayvan|Taipei|taiwan
+BGD|Bangladeş|Dakka|bangladesh
+NPL|Nepal|Katmandu|
+TJK|Tacikistan|Duşanbe|
+LKA|Sri Lanka|Kolombo|
+BHR|Bahreyn|Manama|bahrain
+OMN|Umman|Maskat|oman
+MDV|Maldivler|Male|maldiv
+MDG|Madagaskar|Antananarivo|
+COD|Demokratik Kongo Cumhuriyeti|Kinşasa|demokratik kongo,kongo dc,kdc,dkc
+MLI|Mali|Bamako|
+NER|Nijer|Niamey|niger
+TCD|Çad|Encemine|chad
+AGO|Angola|Luanda|
+UGA|Uganda|Kampala|
+TZA|Tanzanya|Dodoma|tanzania
+ZWE|Zimbabve|Harare|zimbabwe
+ZMB|Zambiya|Lusaka|zambia
+CRI|Kosta Rika|San José|costa rica
+PAN|Panama|Panama|
+KHM|Kamboçya|Phnom Penh|cambodia
+MMR|Myanmar|Naypyidaw|burma,birmanya
+HTI|Haiti|Port-au-Prince|
+DOM|Dominik Cumhuriyeti|Santo Domingo|dominik
+HND|Honduras|Tegucigalpa|
+RWA|Ruanda|Kigali|rwanda
+MOZ|Mozambik|Maputo|mozambique
+NAM|Namibya|Windhoek|namibia
+COG|Kongo Cumhuriyeti|Brazzaville|kongo
+GIN|Gine|Konakri|guinea
+TGO|Togo|Lome|
+BFA|Burkina Faso|Vagadugu|burkina
+GAB|Gabon|Libreville|
+MRT|Moritanya|Nuakşot|mauritania
+SSD|Güney Sudan|Cuba|
+AND|Andorra|Andorra la Vella|
+SMR|San Marino|San Marino|
+LIE|Lihtenştayn|Vaduz|liechtenstein
+LAO|Laos|Vientiane|
+GTM|Guatemala|Guatemala|
+SLV|El Salvador|San Salvador|salvador
+NIC|Nikaragua|Managua|nicaragua
+BHS|Bahamalar|Nassau|bahama,bahamas
+GMB|Gambiya|Banjul|gambia
+BEN|Benin|Porto-Novo|
+LBR|Liberya|Monrovia|liberia
+SLE|Sierra Leone|Freetown|
+BWA|Botsvana|Gaborone|botswana
+CAF|Orta Afrika Cumhuriyeti|Bangui|orta afrika
+ERI|Eritre|Asmara|eritrea
+DJI|Cibuti|Cibuti|djibouti
+BDI|Burundi|Gitega|
+MWI|Malavi|Lilongwe|malawi
+BTN|Bhutan|Thimphu|butan
+FJI|Fiji|Suva|
+PNG|Papua Yeni Gine|Port Moresby|papua
+MUS|Mauritius|Port Louis|morityus
+TTO|Trinidad ve Tobago|Port of Spain|trinidad
+BRB|Barbados|Bridgetown|
+GUY|Guyana|Georgetown|guyan
+SUR|Surinam|Paramaribo|suriname
+BLZ|Belize|Belmopan|
+CPV|Yeşil Burun Adaları|Praia|cabo verde,yeşil burun,cape verde
+GNQ|Ekvator Ginesi|Malabo|
+GNB|Gine-Bissau|Bissau|
+BRN|Brunei|Bandar Seri Begawan|
+SYC|Seyşeller|Victoria|seyşel,seychelles
+TLS|Doğu Timor|Dili|timor
+LSO|Lesotho|Maseru|lesoto
+SWZ|Esvatini|Mbabane|svaziland,eswatini,esvatini krallığı
+COM|Komorlar|Moroni|komor
+WSM|Samoa|Apia|
+TON|Tonga|Nuku'alofa|
+GRD|Grenada|St. George's|
+DMA|Dominika|Roseau|dominica
+LCA|Saint Lucia|Castries|st lucia,santa lucia
+ATG|Antigua ve Barbuda|St. John's|antigua
+VUT|Vanuatu|Port Vila|
+SLB|Solomon Adaları|Honiara|solomon
+STP|São Tomé ve Príncipe|São Tomé|sao tome
+VCT|Saint Vincent ve Grenadinler|Kingstown|st vincent,saint vincent
+KNA|Saint Kitts ve Nevis|Basseterre|st kitts,saint kitts
+FSM|Mikronezya|Palikir|micronesia
+PLW|Palau|Ngerulmud|
+NRU|Nauru|Yaren|
+KIR|Kiribati|Tarawa|
+MHL|Marshall Adaları|Majuro|marshall
+TUV|Tuvalu|Funafuti|
