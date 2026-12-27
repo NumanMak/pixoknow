@@ -65,7 +65,7 @@ const total=()=>M.log.reduce((a,l)=>a+l.pts,0);
 const radios=(id,l,cur,sub)=>{$(id).innerHTML=l.map(o=>`<button role="radio" data-v="${o[0]}" aria-checked="${o[0]===cur}"><b>${o[1]}</b>${sub(o)}</button>`).join('')};
 function setup(){const g=S.mod==='gun';
   radios('modes',MODLAR,S.mod,o=>o[2]);radios('topics',KONULAR,g?'hepsi':S.konu,o=>havuz(o[0]).length+' soru');
-  $('note').textContent=g?'Günün turunda her konudan soru var. Konu seçersen hızlı tura geçersin.':'';
+  $('note').textContent=g?'Günün turunda 7 farklı konudan birer soru var. Konu seçersen hızlı tura geçersin.':'';
   $('play').textContent=g&&S.done[dayN()]?'Bugünün sonucu':'Dartı al';
   const live=S.last!==null&&S.last>=dayN()-1;
   $('stats').innerHTML=[[`${Object.keys(S.vur).length}/${ULKE.length}`,'ülke'],[live?S.streak:0,'gün seri'],[S.n?Math.round(S.sum/S.n):0,'ortalama'],[S.best,'en iyi']].map(a=>`<div><b>${a[0]}</b><span>${a[1]}</span></div>`).join('')}
@@ -119,5 +119,6 @@ function loop(now){const real=Math.max(0,(now-prev)/1000),dt=Math.min(.05,real);
   if(phase==='ask'){left-=Math.min(1,real);const n=Math.ceil(left);if(n!==tickS){tickS=n;clock();if(n<=5&&n>0)beep(n%2?520:440,.06)}if(left<=0)at(null,'Süre bitti')}
   if(shot){shot.t+=Math.min(.1,real);if(phase==='shot'&&shot.t>=bitis(shot))reveal()}
   sahne(now/1000,dt);requestAnimationFrame(loop)}
+new Image().src='bayrak.png'; // ilk bayrak sorusunda kutu boş kalmasın
 Dunya.layout();boya();sndT();home();requestAnimationFrame(loop);
 }
