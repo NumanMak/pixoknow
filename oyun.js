@@ -5,7 +5,7 @@ const yerNo=p=>YER.findLastIndex(y=>p>=y.min);
 const DERECE=[[950,'Ay efsanesi','Dünya sana küçük geliyor.'],[700,'Astronot','Atlas senden kopya çeker.'],[480,'Pilot','Haritayı ezbere uçuyorsun.'],[280,'Baloncu','Yükseliyorsun, ipi bırakma.'],[110,'Çatı atıcısı','Manzara güzel, biraz daha yukarı.'],[0,'Bar müdavimi','Bir tur daha, bu sefer uzaktan.']];
 const MODLAR=[['gun','Günün turu','Herkese aynı 7 soru'],['hizli','Hızlı tur','Rastgele 7 atış'],['sonsuz','Sınırsız','Bırakana kadar']];
 const KONULAR=[['hepsi','Hepsi'],['cografya','Coğrafya'],['komsu','Komşular'],['baskent','Başkentler'],['tarih','Tarih'],['kultur','Kültür'],['spor','Spor'],['sinema','Sinema'],['bilim','Bilim'],['bayrak','Bayraklar']];
-const KEY='pixoknow1',SURE=24,$=i=>document.getElementById(i);
+const KEY='pixoknow1',SURE=15,$=i=>document.getElementById(i);
 let S={mod:'gun',konu:'hepsi',mute:false,done:{},streak:0,last:null,n:0,sum:0,best:0,seen:{},vur:{}};
 try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
 if(!MODLAR.some(m=>m[0]===S.mod))S.mod='gun';if(!KONULAR.some(m=>m[0]===S.konu))S.konu='hepsi';
@@ -98,7 +98,7 @@ function report(){phase='end';shot=null;Dunya.temizle();show('end');const tot=to
   $('et').textContent=baslik();$('total').textContent=tot;$('verdict').textContent=v[1];$('vt').textContent=v[2];$('log').innerHTML=M.log.map(row).join('');$('share').textContent='Sonucu kopyala';$('again').textContent=M.mod==='gun'?'Hızlı tur oyna':'Tekrar oyna'}
 $('f').onsubmit=e=>{e.preventDefault();if(phase!=='ask')return;au();const v=$('ans').value;if(!v.trim())return;const adlar=M.q.a.map(a=>byK[a[0]]),u=ulkeBul(ULKE,v);
   if(u&&adlar.includes(u))return at(u);
-  beep(140,.18,'sawtooth',.06);if(u){left=Math.max(.01,left-3);clock()}$('msg').textContent=u?`${u.n} değil. 3 saniye gitti.`:'Böyle bir ülke bulamadım.';$('ans').className='';void $('ans').offsetWidth;$('ans').className='bad';$('ans').select()};
+  beep(140,.18,'sawtooth',.06);$('msg').textContent=u?`${u.n} değil, tekrar dene.`:'Böyle bir ülke bulamadım.';$('ans').className='';void $('ans').offsetWidth;$('ans').className='bad';$('ans').select()};
 $('ans').oninput=()=>{$('ans').className='';$('msg').textContent=''};
 $('skip').onclick=()=>phase==='ask'&&at(null,'Pas geçtin');
 $('next').onclick=next;$('menu').onclick=home;
