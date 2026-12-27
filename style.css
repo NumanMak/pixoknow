@@ -59,7 +59,10 @@ li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;bac
 .spots i.on{background:var(--acc);color:#1c0b02;border-color:var(--acc)}
 #ask{margin-top:8px}
 #ask h2{font:400 34px/1 var(--d);margin:0;text-wrap:balance}
-#sub{color:var(--mute);margin:4px 0 12px}
+.soru{display:flex;gap:16px;align-items:center;margin-bottom:12px}
+.flag{--w:144px;flex:none;width:var(--w);height:calc(var(--w)*.75);background:url(bayrak.png) calc(var(--x)*-1*var(--w)) calc(var(--y)*-.75*var(--w))/calc(var(--w)*14) auto;image-rendering:pixelated;outline:1px solid var(--line)}
+.row .flag{--w:48px;display:inline-block;vertical-align:middle;margin-right:8px}
+#sub{color:var(--mute);margin:4px 0 0}
 form{display:grid;grid-template-columns:1fr auto;gap:8px}
 #ans{background:#0b0c16;border:1px solid var(--line);padding:8px 12px;font-size:28px;width:100%}
 #ans:focus{outline:0;border-color:var(--acc)}

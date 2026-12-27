@@ -77,7 +77,7 @@ function start(){au();const m=S.mod,qs=m==='gun'?gunun():rastgele();M={mod:m,qs,
 function hud(){$('made').textContent=M.log.filter(l=>l.k).length;$('score').textContent=total();$('pn').textContent=`Atış ${M.i+1}`+(M.n===Infinity?'':`/${M.n}`);
   const was=new Set(M.log.filter(l=>l.k).map(l=>yerNo(l.p))),on=shot?.u?shot.yer:-1;$('spots').innerHTML=YER.map((y,i)=>`<i class="${i===on?'on':was.has(i)?'was':''}">${y.n}</i>`).join('');$('spots').setAttribute('aria-label',on<0?'Atış noktaları':'Atış yeri: '+YER[on].n)}
 function ask(){shot=null;Dunya.temizle();phase='ask';left=tickS=SURE;const q=M.q=M.qs[M.i%M.qs.length];if(M.mod!=='gun'){S.seen[q.id]=(S.seen[q.id]||0)+1;save()}
-  $('q').textContent=q.q;$('sub').textContent=q.t?'Tek doğru cevap':[q.s,'nadir cevap daha uzaktan'].filter(Boolean).join(' · ');$('msg').textContent='';$('ans').value='';$('ans').className='';$('res').hidden=true;$('ask').hidden=false;hud();clock();$('ans').focus({preventScroll:true})}
+  $('q').textContent=q.q;$('flag').hidden=q.y===undefined;if(q.y!==undefined)$('flag').style.cssText=yeri(q.y);$('sub').textContent=q.t?'Tek doğru cevap':q.y!==undefined?q.s:[q.s,'nadir cevap daha uzaktan'].filter(Boolean).join(' · ');$('msg').textContent='';$('ans').value='';$('ans').className='';$('res').hidden=true;$('ask').hidden=false;hud();clock();$('ans').focus({preventScroll:true})}
 function clock(){const n=Math.max(0,Math.ceil(left));$('clock').textContent=n;$('clock').parentNode.classList.toggle('low',n<=5)}
 function at(u,why){const p=u?M.q.a.find(a=>a[0]===u.k)[1]:0,yer=yerNo(p),pts=Math.round(p*YER[yer].x);phase='shot';M.log.push({id:M.q.id,k:u?u.k:null,p,pts});
   $('ask').hidden=true;$('ans').blur();shot={t:0,ev:{},u,why,p,yer,pts,h:u||byK[M.q.a[0][0]],from:{...cam},yeni:u&&!S.vur[u.k]};hud()}
@@ -91,7 +91,8 @@ function next(){if(phase!=='res')return;beep(660,.06);if(M.log.length>=M.n)retur
 function finish(){const tot=total();
   if(M.mod==='gun'&&!S.done[M.day]){S.done[M.day]=M.log;S.streak=S.last===M.day-1?S.streak+1:1;S.last=M.day;for(const k in S.done)if(+k<M.day-7)delete S.done[k]}
   if(M.mod!=='sonsuz'){S.n++;S.sum+=tot;S.best=Math.max(S.best,tot)}save();report()}
-const row=l=>{const q=byId[l.id];if(!q)return'';return`<div class="row"><div><p>${q.q}</p><p>${l.k?`${byK[l.k].n}, ${YER[yerNo(l.p)].den.toLocaleLowerCase('tr')}`:q.t?`Bilemedin: ${byK[q.a[0][0]].n}`:'Bilemedin'}</p></div><div class="pt">${l.pts}</div>${q.t?'':`<details><summary>${q.a.length} cevabın hepsi</summary><div class="all">${q.a.map(a=>`<span${a[0]===l.k?' class="me"':''}>${byK[a[0]].n} ${a[1]}</span>`).join('')}</div></details>`}</div>`};
+const yeri=i=>`--x:${i%14};--y:${i/14|0}`;
+const row=l=>{const q=byId[l.id];if(!q)return'';return`<div class="row"><div><p>${q.y===undefined?'':`<i class="flag" style="${yeri(q.y)}"></i>`}${q.q}</p><p>${l.k?`${byK[l.k].n}, ${YER[yerNo(l.p)].den.toLocaleLowerCase('tr')}`:q.t?`Bilemedin: ${byK[q.a[0][0]].n}`:'Bilemedin'}</p></div><div class="pt">${l.pts}</div>${q.t?'':`<details><summary>${q.a.length} cevabın hepsi</summary><div class="all">${q.a.map(a=>`<span${a[0]===l.k?' class="me"':''}>${byK[a[0]].n} ${a[1]}</span>`).join('')}</div></details>`}</div>`};
 const baslik=()=>M.mod==='sonsuz'?`Sınırsız, ${M.log.length} atış`:M.mod==='gun'?`Günün turu #${M.day}`:'Hızlı tur';
 function report(){phase='end';shot=null;Dunya.temizle();show('end');const tot=total(),v=DERECE.find(x=>(M.mod==='sonsuz'?tot/M.log.length*7:tot)>=x[0]);
   $('et').textContent=baslik();$('total').textContent=tot;$('verdict').textContent=v[1];$('vt').textContent=v[2];$('log').innerHTML=M.log.map(row).join('');$('share').textContent='Sonucu kopyala';$('again').textContent=M.mod==='gun'?'Hızlı tur oyna':'Tekrar oyna'}

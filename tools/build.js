@@ -39,6 +39,9 @@ const bn=k=>raw[k].borders.filter(b=>by[b]);
 for(const c of C){const b=bn(c.k);if(b.length>=3)list('komsu',`Karadan komşusu ${c.n} olan bir ülke söyle`,`${b.length} komşusu var`,b,'k-'+c.k)}
 const tart=['ISR','PSE','LKA']; // başkenti tartışmalı olanlar başkent sorusuna girmez
 C.forEach(c=>{if(c.i<=165&&!tart.includes(c.k)&&c.b.replace(/ .*/,'')!==c.n)one('baskent',c.f*.95+5,`Başkenti ${c.b} olan ülke hangisi?`,c.k,'b-'+c.k)});
+// bayrak resmi soruları (y: bayrak.png'deki sıra). Bayrağı neredeyse aynı olan ikililerde iki cevap da doğru
+const ayni={ROU:'TCD',IDN:'MCO'};
+C.forEach(c=>{if(Object.values(ayni).includes(c.k))return;const p=x=>[x.k,cl(x.f*.95+5,1,100)],es=by[ayni[c.k]];Q.push({id:'y-'+c.k,c:'bayrak',q:'Bu bayrak hangi ülkenin?',s:es?'İki ülkenin bayrağı neredeyse aynı, ikisi de doğru':'',...(es?{}:{t:1}),y:c.i-1,a:es?[p(c),p(es)]:[p(c)]})});
 const up=s=>s.toLocaleUpperCase('tr'),group=(f)=>{const g={};C.forEach(c=>(g[f(c)]??=[]).push(c.k));return Object.entries(g).filter(([k,v])=>k!=='null'&&v.length>=4).sort((a,b)=>a[0].localeCompare(b[0],'tr'))};
 group(c=>up(c.n[0])).forEach(([l,k])=>list('cografya',`Adı ${l} harfiyle başlayan bir ülke söyle`,'Türkçe adıyla',l==='İ'?[...k,'GBR']:k,'h-'+l));
 group(c=>tart.includes(c.k)?null:up(c.b[0])).forEach(([l,k])=>list('baskent',`Başkenti ${l} harfiyle başlayan bir ülke söyle`,'Ülkenin adını yaz, başkentin değil',k,'bh-'+l));
