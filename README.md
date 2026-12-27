@@ -10,7 +10,8 @@ Pixel genel kültür oyunu. Her cevap bir ülke; dart dünya haritasında o ülk
 | --- | --- |
 | `veri.js` | Harita, ülkeler ve sorular. `tools/build.js` üretir |
 | `esles.js` | Yazılan cevabı ülkeyle eşleştirir, ufak yazım hatasını kabul eder |
-| `dunya.js` | Pixel dünya haritası, atış noktaları, atıcı ve dart |
+| `dunya.js` | Pixel dünya haritası ve dart |
+| `cizim.js` | Atıcı ve yedi mekânın pixel çizimleri |
 | `oyun.js` | Oyun akışı, puan, ses, ekranlar |
 | `tools/*.txt` | Elle düzenlenen ülke ve soru listeleri |
 

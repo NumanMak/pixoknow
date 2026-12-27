@@ -39,10 +39,10 @@ function kamera(dt){
 function once(n,f){if(!shot.ev[n]){shot.ev[n]=1;f()}}
 function sahne(t,dt){
   kamera(dt);const s=shot,vurdu=s&&s.t>land(s);
-  Dunya.hedef(vurdu?s.h.i:0);Dunya.begin(vurdu&&(calm||s.t>land(s)+.7||(s.t*10|0)&1),t,s&&s.yer===0?smooth(cl(s.t/GEL)):0);
+  Dunya.hedef(vurdu?s.h.i:0);Dunya.begin(vurdu&&(calm||s.t>land(s)+.7||(s.t*10|0)&1),t,s?s.yer:0,s&&(phase==='shot'||phase==='res')?smooth(cl(s.t/GEL)):0);
   if(!s||phase==='end'||phase==='home'){Dunya.end(dt);return}
   const L=land(s),q=smooth(cl(s.t/GEL)),z=smooth(cl((s.t-L-.3)/.9)),W=Dunya.W,H=Dunya.H,off=(1-q)*110+z*130,p=Dunya.P(s.h.la,s.h.lo);
-  if(off<125){const [g,on]=Dunya.SAHNE[s.yer](off,t),arm=s.t<.4?0:s.t<REL-.12?smooth((s.t-.4)/(REL-.52)):1+cl((s.t-REL+.12)/.2);const h=Dunya.atici(W/2-4,g,arm,s.yer>=4);if(s.t<REL+.03)s.el=h;on?.()}
+  if(off<125){const [g,on]=Dunya.SAHNE[s.yer](off,t),arm=s.t<.4?0:s.t<REL-.12?smooth((s.t-.4)/(REL-.52)):1+cl((s.t-REL+.12)/.2);const h=Dunya.atici(W/2-4,g,arm,s.yer>=4,t);if(s.t<REL+.03)s.el=h;on?.()}
   if(s.t>REL-.12)once('at',()=>beep(900,.18,'triangle',.07,0,240));
   if(s.t>=REL&&s.t<L){const at=k=>[lerp(s.el[0],p[0],k),lerp(s.el[1]-9,p[1],k)-Math.sin(k*Math.PI)*H*.1],k=(s.t-REL)/ucus(s),a=at(k),b=at(Math.max(0,k-.05));
     Dunya.dart(a[0],a[1],Math.atan2(b[1]-a[1]||1,b[0]-a[0]),lerp(34,s.yer>3?7:12,Math.sqrt(k)));
