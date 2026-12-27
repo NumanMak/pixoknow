@@ -8,7 +8,7 @@ kultur|22|Machu Picchu hangi ülkede?|PER
 kultur|28|Petra Antik Kenti hangi ülkede?|JOR
 kultur|34|Angkor Vat tapınağı hangi ülkede?|KHM
 kultur|14|Taco ve guacamole hangi ülkenin mutfağından?|MEX
-kultur|24|Kimchi hangi ülkenin geleneksel yemeği?|KOR
+kultur|24|Kimchi en çok hangi ülkeyle özdeşleşti? (Seul)|KOR
 kultur|38|Pho çorbası hangi ülkenin yemeği?|VNM
 kultur|48|Ceviche'yi millî yemeği sayan, 28 Haziran'ı ceviche günü ilan eden ülke hangisi?|PER
 kultur|26|Paella hangi ülkenin yemeği?|ESP

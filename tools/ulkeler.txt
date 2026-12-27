@@ -171,7 +171,7 @@ GUY|Guyana|Georgetown|guyan
 SUR|Surinam|Paramaribo|suriname
 BLZ|Belize|Belmopan|
 CPV|Yeşil Burun Adaları|Praia|cabo verde,yeşil burun,cape verde
-GNQ|Ekvator Ginesi|Malabo|
+GNQ|Ekvator Ginesi|Ciudad de la Paz|
 GNB|Gine-Bissau|Bissau|
 BRN|Brunei|Bandar Seri Begawan|
 SYC|Seyşeller|Victoria|seyşel,seychelles

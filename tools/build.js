@@ -37,15 +37,15 @@ lines('listeler.txt').forEach(([c,q,s,k])=>list(c,q,s||'',k.split(/\s+/),'l-'+q)
 lines('tekler.txt').forEach(([c,d,q,k])=>one(c,d,q,k,'t-'+q));
 const bn=k=>raw[k].borders.filter(b=>by[b]);
 for(const c of C){const b=bn(c.k);if(b.length>=3)list('komsu',`Karadan komşusu ${c.n} olan bir ülke söyle`,`${b.length} komşusu var`,b,'k-'+c.k)}
-const tart=['ISR','PSE']; // başkenti tartışmalı olanlar başkent sorusuna girmez
+const tart=['ISR','PSE','LKA']; // başkenti tartışmalı olanlar başkent sorusuna girmez
 C.forEach(c=>{if(c.i<=165&&!tart.includes(c.k)&&c.b.replace(/ .*/,'')!==c.n)one('baskent',c.f*.95+5,`Başkenti ${c.b} olan ülke hangisi?`,c.k,'b-'+c.k)});
 const up=s=>s.toLocaleUpperCase('tr'),group=(f)=>{const g={};C.forEach(c=>(g[f(c)]??=[]).push(c.k));return Object.entries(g).filter(([k,v])=>k!=='null'&&v.length>=4).sort((a,b)=>a[0].localeCompare(b[0],'tr'))};
-group(c=>up(c.n[0])).forEach(([l,k])=>list('cografya',`Adı ${l} harfiyle başlayan bir ülke söyle`,'Türkçe adıyla',k,'h-'+l));
+group(c=>up(c.n[0])).forEach(([l,k])=>list('cografya',`Adı ${l} harfiyle başlayan bir ülke söyle`,'Türkçe adıyla',l==='İ'?[...k,'GBR']:k,'h-'+l));
 group(c=>tart.includes(c.k)?null:up(c.b[0])).forEach(([l,k])=>list('baskent',`Başkenti ${l} harfiyle başlayan bir ülke söyle`,'Ülkenin adını yaz, başkentin değil',k,'bh-'+l));
 group(c=>c.n.includes(' ')||c.n.length>6?null:c.n.length).forEach(([l,k])=>list('cografya',`Adı ${l} harfli bir ülke söyle`,'Türkçe adıyla',k,'u-'+l));
 list('cografya','Adı "-istan" ile biten bir ülke söyle','Türkçe adıyla',C.filter(c=>c.n.endsWith('istan')).map(c=>c.k),'e-istan');
 const reg=(r,x=[])=>C.filter(c=>raw[c.k].region===r||x.includes(c.k)).map(c=>c.k),ll=C.filter(c=>raw[c.k].landlocked).map(c=>c.k);
-const eu=reg('Europe',['TUR','CYP','GEO','AZE','ARM','KAZ']),as=reg('Asia',['RUS','EGY']),af=reg('Africa');
+const eu=reg('Europe',['TUR','CYP','GEO','AZE','ARM','KAZ']),as=reg('Asia',['RUS','EGY','CYP']),af=reg('Africa');
 list('cografya','Avrupa\'da toprağı olan bir ülke söyle','Sınırda kalanlar da sayılır',eu,'r-eu');list('cografya','Asya\'da toprağı olan bir ülke söyle','',as,'r-as');list('cografya','Afrika\'da bir ülke söyle','54 ülke',af,'r-af');list('cografya','Okyanusya\'da bir ülke söyle','14 ülke',reg('Oceania'),'r-ok');
 [['Avrupa',eu],['Asya',as],['Afrika',af]].forEach(([n,g])=>list('cografya',`${n}'da denize kıyısı olmayan bir ülke söyle`,'Hazar göl sayılır',g.filter(k=>ll.includes(k)&&!(n==='Asya'&&k==='RUS')),'ll-'+n));
 list('cografya','Yüzölçümü 1 milyon km²\'yi aşan bir ülke söyle','',C.filter(c=>raw[c.k].area>1e6).map(c=>c.k),'a-1m');list('cografya','Yüzölçümü 1.000 km²\'nin altında olan bir ülke söyle','',C.filter(c=>raw[c.k].area<1000).map(c=>c.k),'a-1k');
